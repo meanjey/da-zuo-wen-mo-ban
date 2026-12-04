@@ -136,6 +136,24 @@ font-size:12px; font-weight:800; padding:1px 8px; border-radius:5px; margin-top:
 .enonly .sent .zh, .enonly .sent .notes{ display:none;}
 .enonly .sent .en{ margin-bottom:0;}
 
+/* 万能例子库（折叠） */
+.exlib{ margin-top:10px; background:var(--soft2); border-radius:8px; padding:2px 12px 8px;}
+.exlib-head{
+display:flex; width:100%; align-items:center; justify-content:space-between; gap:8px;
+background:none; border:none; padding:8px 0 4px;
+font-weight:800; font-size:15px; color:var(--ink); text-align:left;
+}
+.exlib-arrow{ font-size:13px; transition:transform .15s; flex:none;}
+.exlib-head[aria-expanded="true"] .exlib-arrow{ transform:rotate(180deg);}
+.exlib-rule{ font-size:14px; font-weight:700; line-height:1.6; margin:4px 0 2px;}
+.exitem{ padding:9px 0 3px; border-top:1px solid var(--line);}
+.exitem .etag{
+display:inline-block; background:var(--tagbg); color:var(--tagink);
+font-size:12px; font-weight:800; padding:1px 8px; border-radius:5px; margin-bottom:5px;
+}
+.exitem .en{ font-size:15.5px; font-weight:700; line-height:1.55; margin:0 0 4px;}
+.exitem .zh{ font-size:14px; color:var(--sub); margin:0; line-height:1.6;}
+
 /* 词箱 / 描图 */
 .arrow{ color:var(--faint); font-weight:700; padding:0 2px;}
 .formula{
@@ -202,6 +220,14 @@ border:1.5px solid var(--line); border-radius:10px; background:var(--bg); color:
 }
 .field textarea{ min-height:76px; resize:vertical; line-height:1.5;}
 .field input:focus,.field textarea:focus{ outline:2px solid var(--ink); outline-offset:1px;}
+.exfill{ display:flex; flex-wrap:wrap; gap:8px; margin-bottom:8px;}
+.exbtn{
+min-height:38px; padding:5px 14px;
+background:var(--bg); color:var(--ink);
+border:1.5px solid var(--ink); border-radius:999px; font-weight:600; font-size:14.5px;
+}
+.exbtn[aria-pressed="true"]{ background:var(--tagbg); color:var(--tagink); border-color:var(--tagbg);}
+.exbtn:active{ background:var(--tagbg); color:var(--tagink);}
 .wcbar{ display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:18px 0 10px;}
 .wcbar .wc{ font-size:22px; font-weight:800;}
 .wcbar .target{ color:var(--sub); font-size:14.5px;}
@@ -435,6 +461,32 @@ font-size:16.5px; font-weight:800;
 <p class="zh">例如，<span class="ph-inline">【例子句】</span>。</p>
 <div class="notes">
 <div class="note"><span class="ntag">说明</span><span>填一句身边的具体小事，一句即可（如室友坚持晨跑一学期，体测从不及格变优秀）；这是全篇唯一的「自己的东西」，是防模板雷同的关键一笔；实在没例子可以不写。</span></div>
+<div class="exlib">
+<button class="exlib-head" id="exlibToggle" aria-expanded="false" aria-controls="exlibBody"><span>万能例子库（4句）</span><span class="exlib-arrow">▾</span></button>
+<div class="exlib-body" id="exlibBody" hidden>
+<p class="exlib-rule">规矩：考场上题材对得上就用现成的，对不上就空着不写，绝不现编。</p>
+<div class="exitem">
+<span class="etag">坚持/自律</span>
+<p class="en">For example, a friend of mine kept running every morning for one term, and his physical test score improved from a fail to a good mark.</p>
+<p class="zh">比如，我一个朋友坚持晨跑了一整个学期，他的体测成绩从不及格变成了良好。</p>
+</div>
+<div class="exitem">
+<span class="etag">环保/意识</span>
+<p class="en">For example, in my city, after people were encouraged to sort their garbage, the streets and rivers became much cleaner than before.</p>
+<p class="zh">比如，在我生活的城市，人们被鼓励垃圾分类之后，街道和河流都比以前干净多了。</p>
+</div>
+<div class="exitem">
+<span class="etag">学习/选择</span>
+<p class="en">For example, a senior in my university chose several hard but useful courses, and the skills he learned helped him find a good job after graduation.</p>
+<p class="zh">比如，我大学的一位学长选了几门难但有用的课，他学到的技能帮他在毕业后找到了一份好工作。</p>
+</div>
+<div class="exitem">
+<span class="etag">手机/陪伴</span>
+<p class="en">For example, when my family put down our phones during dinner, we talked much more and felt closer to each other.</p>
+<p class="zh">比如，当我家人在晚饭时放下手机，我们聊得更多了，彼此感觉更亲近了。</p>
+</div>
+</div>
+</div>
 </div>
 </div>
 <div class="sent">
@@ -871,7 +923,14 @@ font-size:16.5px; font-weight:800;
 <textarea id="inDesc" class="en" placeholder="如 sitting on a boat, two tourists are throwing garbage into the lake" autocomplete="off"></textarea>
 </div>
 <div class="field grp-ours">
-<label for="inEx">例子句（我们版第二段，可空——空着就不拼这一句；只填内容，不用写 For example）</label>
+<label for="inEx">例子句（我们版第二段，可空——空着就不拼这一句）</label>
+<div class="exfill">
+<button type="button" class="exbtn" aria-pressed="false" data-ex="For example, a friend of mine kept running every morning for one term, and his physical test score improved from a fail to a good mark.">坚持/自律</button>
+<button type="button" class="exbtn" aria-pressed="false" data-ex="For example, in my city, after people were encouraged to sort their garbage, the streets and rivers became much cleaner than before.">环保/意识</button>
+<button type="button" class="exbtn" aria-pressed="false" data-ex="For example, a senior in my university chose several hard but useful courses, and the skills he learned helped him find a good job after graduation.">学习/选择</button>
+<button type="button" class="exbtn" aria-pressed="false" data-ex="For example, when my family put down our phones during dinner, we talked much more and felt closer to each other.">手机/陪伴</button>
+<button type="button" class="exbtn" id="exClear">清空</button>
+</div>
 <input type="text" id="inEx" class="en" placeholder="如 my roommate kept jogging every morning for a whole term, and his PE test result rose from a fail to excellent" autocomplete="off" />
 </div>
 
@@ -1061,6 +1120,26 @@ inXX.addEventListener("input", renderEssay);
 inDesc.addEventListener("input", renderEssay);
 inEx.addEventListener("input", renderEssay);
 
+/* ---------- 拼文：万能例子一键填入（仅我们版） ---------- */
+var exBtns = Array.prototype.slice.call(document.querySelectorAll(".exbtn[data-ex]"));
+function syncExBtns(){
+var v = inEx.value.trim();
+exBtns.forEach(function(b){ b.setAttribute("aria-pressed", v === b.getAttribute("data-ex")? "true": "false");});
+}
+exBtns.forEach(function(b){
+b.addEventListener("click", function(){
+inEx.value = b.getAttribute("data-ex");
+syncExBtns();
+renderEssay();
+});
+});
+document.getElementById("exClear").addEventListener("click", function(){
+inEx.value = "";
+syncExBtns();
+renderEssay();
+});
+inEx.addEventListener("input", syncExBtns);
+
 function esc(s){
 return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 }
@@ -1070,7 +1149,7 @@ return s.trim().replace(/[\s.。]+$/,"");
 function buildOursParts(){
 var xx = inXX.value.trim();
 var desc = cleanDesc(inDesc.value);
-var ex = cleanDesc(inEx.value);
+var ex = cleanDesc(inEx.value).replace(/^for example\s*,?\s*/i, "");
 var cat = choice.cat;
 var xxH = xx? '<span class="filled">' + esc(xx) + '</span>': '<span class="ph">【xx】</span>';
 var xxT = xx? xx: "";
@@ -1386,6 +1465,15 @@ hideDef();
 } else if(!defbar.contains(t)){
 hideDef();
 }
+});
+
+/* ---------- 模板：万能例子库折叠（默认收起，不记忆） ---------- */
+var exlibToggle = document.getElementById("exlibToggle");
+var exlibBody = document.getElementById("exlibBody");
+exlibToggle.addEventListener("click", function(){
+var open = exlibToggle.getAttribute("aria-expanded") === "true";
+exlibToggle.setAttribute("aria-expanded", open? "false": "true");
+exlibBody.hidden = open;
 });
 
 /* ---------- 恢复上次位置 ---------- */
