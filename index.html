@@ -394,11 +394,14 @@ font-size:16.5px; font-weight:800;
 <!-- ===== 我们版 · 第1段 ===== -->
 <div class="parapage" data-para-page="0" data-ver="ours">
 <div class="sent">
-<div class="slabel">句 1</div>
-<p class="en">The cartoon presents us with a striking scene: <span class="ph-inline">【描图句】</span>.</p>
-<p class="zh">这幅漫画向我们呈现了一个引人深思的场景：<span class="ph-inline">【描图句】</span>。</p>
+<div class="slabel">句 1 · 二选一（正面图 / 负面图）</div>
+<p class="en">The cartoon presents us with a warm and encouraging scene: <span class="ph-inline">【描图句】</span>.</p>
+<p class="zh">正面图：这幅漫画向我们呈现了一个温暖而鼓舞人心的场景：<span class="ph-inline">【描图句】</span>。</p>
+<p class="en">The cartoon presents us with a worrying and thought-provoking scene: <span class="ph-inline">【描图句】</span>.</p>
+<p class="zh">负面图：这幅漫画向我们呈现了一个令人担忧、发人深省的场景：<span class="ph-inline">【描图句】</span>。</p>
 <div class="notes">
-<div class="note"><span class="ntag">注意</span><span>不再分 vividly/ironically，一个开头走天下；描图句接在冒号后，首字母小写（和原版同一规则）。</span></div>
+<div class="note"><span class="ntag">选词</span><span>同一句框只换中间的形容词：图讲好事（坚持、互助、文化自信这类）用 warm and encouraging；图在讽刺坏现象（乱扔垃圾、沉迷手机这类）用 worrying and thought-provoking。这一步等于原版 vividly/ironically 的分工，选错不致命，但选对了阅卷第一眼就知道你看懂图了。</span></div>
+<div class="note"><span class="ntag">注意</span><span>描图句接在冒号后，首字母小写（不变）。</span></div>
 </div>
 </div>
 <div class="sent">
@@ -803,6 +806,13 @@ font-size:16.5px; font-weight:800;
 <button class="opt en" aria-pressed="false" data-val="ironically">ironically 讽刺</button>
 </div>
 </div>
+<div class="optgroup grp-ours">
+<div class="glabel">开头（图是正面还是负面）</div>
+<div class="opts" data-opt="opening">
+<button class="opt en" aria-pressed="true" data-val="warm and encouraging">正面图 · warm and encouraging</button>
+<button class="opt en" aria-pressed="false" data-val="worrying and thought-provoking">负面图 · worrying and thought-provoking</button>
+</div>
+</div>
 <div class="optgroup">
 <div class="glabel">主旨类别</div>
 <div class="opts" data-opt="cat">
@@ -1032,7 +1042,7 @@ essayPages.forEach(function(p){ p.hidden = Number(p.getAttribute("data-essay-pag
 essayTabs.forEach(function(t){ t.addEventListener("click", function(){ showEssay(Number(t.getAttribute("data-essay")));});});
 
 /* ---------- 拼文 ---------- */
-var choice = { adv:"vividly", cat:"virtue", scope:"personal", succ:"academic", measure:"edu", xi:"yes", quote:"self"};
+var choice = { adv:"vividly", opening:"warm and encouraging", cat:"virtue", scope:"personal", succ:"academic", measure:"edu", xi:"yes", quote:"self"};
 document.querySelectorAll(".opts").forEach(function(group){
 var key = group.getAttribute("data-opt");
 group.querySelectorAll(".opt").forEach(function(btn){
@@ -1085,9 +1095,9 @@ none: ""
 };
 var quote = quotes[choice.quote] || "";
 
-var p1H = "The cartoon presents us with a striking scene: " + descH + ". "
+var p1H = "The cartoon presents us with a " + choice.opening + " scene: " + descH + ". "
 + "What the cartoon really tells us is simple: the " + cat + " of " + xxH + " is well worth our attention.";
-var p1T = "The cartoon presents us with a striking scene: " + descT + ". "
+var p1T = "The cartoon presents us with a " + choice.opening + " scene: " + descT + ". "
 + "What the cartoon really tells us is simple: the " + cat + " of " + xxT + " is well worth our attention.";
 
 var p2H = "The importance of " + xxH + " can be seen from the following points. "
@@ -1261,6 +1271,8 @@ var DICT = {
 "this":"这、这一","that":"那；引导从句","will":"将会","could":"可能、能够",
 "should":"应当","must":"必须","an":"一个",
 "striking":"引人注目的","presents":"呈现","scene":"场景","tells":"告诉","simple":"简单的",
+"warm":"温暖的","encouraging":"鼓舞人心的","worrying":"令人担忧的","thought-provoking":"发人深省的",
+"thought":"发人深省的（thought-provoking 发人深省的）","provoking":"发人深省的（thought-provoking 发人深省的）",
 "well worth":"非常值得","importance":"重要性","seen":"被看出（can be seen 可以被看出）",
 "can be seen":"可以被看出","following":"以下的","points":"要点",
 "few":"很少（few would deny 很少有人会否认）","deny":"否认","conditions":"条件","often":"往往",
