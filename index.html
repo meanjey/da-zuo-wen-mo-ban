@@ -44,13 +44,13 @@ font-size:17px; font-weight:600;
 /* 二级模块导航 */
 .mods{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-bottom:16px;}
 @media (min-width:560px){.mods{ grid-template-columns:repeat(6,1fr);}}
-.mod,.cmod{
+.mod,.cmod,.clmod{
 min-height:44px; padding:6px 2px;
 background:var(--bg); color:var(--sub);
 border:1.5px solid var(--line); border-radius:10px;
 font-size:16px; font-weight:600;
 }
-.mod[aria-selected="true"],.cmod[aria-selected="true"]{ background:var(--tagbg); color:var(--tagink); border-color:var(--tagbg);}
+.mod[aria-selected="true"],.cmod[aria-selected="true"],.clmod[aria-selected="true"]{ background:var(--tagbg); color:var(--tagink); border-color:var(--tagbg);}
 
 section[hidden]{ display:none!important;}
 
@@ -195,17 +195,17 @@ background:transparent; color:#ffffff; font-size:24px; line-height:1;
 .essayfig{ margin:0 0 14px;}
 .essayfig img{ display:block; width:100%; height:auto; border:1px solid #9a9a9a; border-radius:6px; background:#ffffff;}
 .essayfig figcaption{ font-size:13.5px; color:var(--sub); margin-top:6px; line-height:1.55;}
-.essay p.body,.ctessay p.body{ font-family:Georgia,"Times New Roman","Songti SC",serif; font-size:16.5px; line-height:1.75; margin:0 0 6px;}
-.essay p.body b,.ctessay p.body b{ font-weight:700;}
-.essay u.fill,.ctessay u.fill{ background:var(--tagbg); color:var(--tagink); font-weight:800; font-size:1.08em; line-height:1.35; border-radius:6px; padding:2px 8px; text-decoration:none; -webkit-box-decoration-break:clone; box-decoration-break:clone;}
-.essay .gist,.ctessay .gist{ color:var(--sub); font-size:14.5px; background:var(--soft); border-radius:8px; padding:9px 12px; margin:0 0 16px;}
-.essay .gist b,.ctessay .gist b{ color:var(--ink);}
+.essay p.body,.ctessay p.body,.clessay p.body{ font-family:Georgia,"Times New Roman","Songti SC",serif; font-size:16.5px; line-height:1.75; margin:0 0 6px;}
+.essay p.body b,.ctessay p.body b,.clessay p.body b{ font-weight:700;}
+.essay u.fill,.ctessay u.fill,.clessay u.fill{ background:var(--tagbg); color:var(--tagink); font-weight:800; font-size:1.08em; line-height:1.35; border-radius:6px; padding:2px 8px; text-decoration:none; -webkit-box-decoration-break:clone; box-decoration-break:clone;}
+.essay .gist,.ctessay .gist,.clessay .gist{ color:var(--sub); font-size:14.5px; background:var(--soft); border-radius:8px; padding:9px 12px; margin:0 0 16px;}
+.essay .gist b,.ctessay .gist b,.clessay .gist b{ color:var(--ink);}
 .legend{ font-size:13.5px; color:var(--sub); margin-bottom:12px;}
 
 /* 拼文 */
 .optgroup{ margin-bottom:14px;}
 .optgroup .glabel{ font-weight:800; font-size:15px; margin-bottom:6px;}
-.opts,.copts{ display:flex; flex-wrap:wrap; gap:8px;}
+.opts,.copts,.clopts{ display:flex; flex-wrap:wrap; gap:8px;}
 .opt{
 min-height:42px; padding:6px 16px;
 background:var(--bg); color:var(--sub);
@@ -1580,20 +1580,353 @@ font-size:16.5px; font-weight:800;
 </section>
 </div>
 
-<!-- ============ 材料类（占位） ============ -->
+<!-- ============ 材料类 ============ -->
 <div id="panel-cailiao" hidden>
-<div class="card">
-<span class="steptag">待学</span>
-<h3>材料类大作文</h3>
-<p>结构与图画类一致，学完这节课后按同样的分区补进来：审题、模板（英文配中文翻译）、范文、拼文。</p>
-<ul class="todo-list">
-<li>审题（待上线）</li>
-<li>模板（待上线）</li>
-<li>范文（待上线）</li>
-<li>拼文（待上线）</li>
-</ul>
-<button class="bigbtn" data-goto-tab="tuhua">先去学图画类</button>
+<div class="mods" role="tablist" aria-label="材料类模块">
+<button class="clmod" role="tab" aria-selected="true" data-clmod="shenti">审题</button>
+<button class="clmod" role="tab" aria-selected="false" data-clmod="muban">模板</button>
+<button class="clmod" role="tab" aria-selected="false" data-clmod="liziku">例子库</button>
+<button class="clmod" role="tab" aria-selected="false" data-clmod="fanwen">范文</button>
+<button class="clmod" role="tab" aria-selected="false" data-clmod="pinwen">拼文</button>
 </div>
+
+<!-- ===== 材料 · 审题 ===== -->
+<section id="cl-sec-shenti">
+<div class="banner">材料类：立场永远定「部分同意」，全文只有结论句要自己填<span class="small">材料只读两三分钟抓结论句，题干不用读。</span></div>
+<div class="pgroup" data-pager="cl-shenti">
+<div class="ppage">
+<div class="card">
+<span class="graytag">题型 · 2023 年大纲新增</span>
+<p style="margin-top:4px;">材料类是 <strong>2023 年大纲新增</strong>的题型，<strong>至今从未真考过</strong>，目前只有大纲里英一、英二各一个例题。</p>
+<p>老师警告：<strong>不要有侥幸心理</strong>——图画、图表、材料三类各按<strong>三分之一概率</strong>准备。</p>
+<p>题干固定三个要求：</p>
+<p>① 表明你是否同意、或多大程度同意作者的观点；<br />② 给出理由；<br />③ <strong>必须有相关例子</strong>——这一条是材料类独有的，图画、图表的题干从没要求过举例。</p>
+<p><strong>字数：</strong>英一 160–200 词；英二至少 150 词。</p>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">材料共性 · 长什么样</span>
+<p style="margin-top:4px;"><strong>社科话题</strong> + <strong>旧现象、新发现</strong>：先讲大众通常的看法，再反转给出新结论。</p>
+<p>材料会<strong>引用研究</strong>来支撑这个新结论，而且<strong>作者观点明确</strong>——不用你猜他站哪边。</p>
+<p>抓住这个结构，结论句就好找了：反转之后、研究支持的那个说法，就是作者的观点。</p>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="steptag">固定立场 · 永远不变</span>
+<h3>态度永远定「部分同意」</h3>
+<p>理由很硬：材料只有约 <strong>100 词</strong>，任何道理都说不全，作者必然是在<strong>过分简化的基础上</strong>得出一个<strong>宽泛的论断</strong>，必然有缺陷、有反例。</p>
+<p>所以<strong>同意一半、不同意一半永远成立</strong>——不用看材料是什么，先把立场钉死。</p>
+<p>模板第一段句 2 就是这句立场，背下来直接写。</p>
+<button class="jump" data-goto-clmod="muban">去「模板」看立场句 →</button>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">审题三步</span>
+<div class="exline">
+<span class="k">第 1 步 · 必做</span>
+<span>读材料，抓<strong>作者结论句</strong>。材料只读两三分钟，题干不用读；全文只有这一句要自己填。</span>
+</div>
+<div class="exline">
+<span class="k">第 2 步 · 选做</span>
+<span><strong>改写结论句</strong>（主宾互换、主被动互换），不想改直接抄也行。</span>
+</div>
+<div class="exline">
+<span class="k">第 3 步 · 必做</span>
+<span>定<strong>两个类型</strong>：用哪个例子、第三段讲人还是讲事（见最后一页「类型判定」）。</span>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">结论句特征 ① · 研究结论句</span>
+<p style="margin-top:4px;">标志：<span class="en"><strong>study / survey / research</strong></span> + <span class="en"><strong>found / indicate / reveal / show</strong></span> + <span class="en"><strong>that</strong></span> 从句。</p>
+<p>近 100 词的文章里，引用的研究结论<strong>必与作者同向</strong>，that 后面就是作者观点，<strong>可直接抄</strong>。</p>
+<div class="exline">
+<span class="k">例句 1</span>
+<span class="en">Recent studies found that communicating uncertainty and even admitting our mistakes is not harmful and can even be beneficial to trustworthiness.</span>
+</div>
+<div class="exline">
+<span class="k">例句 2</span>
+<span class="en">Studies in the U.S. and the U.K. consistently show that children have lost the right to wander.</span>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">结论句特征 ② · 「所以」句</span>
+<p style="margin-top:4px;"><span class="en"><strong>so / this is why / therefore / consequently / thus</strong></span> 后面的内容，往往就是结论。</p>
+<div class="exline">
+<span class="k">例句 1</span>
+<span class="en">So, failure in expertise can be compensated by higher integrity and benevolence.</span>
+</div>
+<div class="exline">
+<span class="k">例句 2</span>
+<span class="en">Therefore, it is far better to spend money on experiences like interesting trips, unique meals or even going to the cinema.</span>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">拼接 · 一句不够时</span>
+<p style="margin-top:4px;">找到的句子只覆盖观点的一部分时，把两句拼成一句：</p>
+<p>① 两句之间加 <span class="en"><strong>and</strong></span> 连成一句；<br />② 把 <span class="en"><strong>this is why</strong></span> 换成 <span class="en"><strong>so</strong></span>；<br />③ 或反转成 <span class="en"><strong>because</strong></span> 句。</p>
+<div class="exline">
+<span class="k">示例</span>
+<span class="en">children have lost the right to wander, and this is why many of our youth turn to technology.</span>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">改写 · 选做</span>
+<p style="margin-top:4px;">两招：<strong>主宾互换</strong>、<strong>主动被动互换</strong>。原文是被动句时，把 <span class="en">be done by</span> 改成 <span class="en">do</span>、主宾对调即可。</p>
+<div class="exline">
+<span class="k">示例 1</span>
+<span class="en">failure in expertise can be compensated by higher integrity and benevolence</span><span class="arrow"> → </span><span class="en"><strong>Higher integrity and benevolence can compensate failure in expertise.</strong></span>
+</div>
+<div class="exline">
+<span class="k">示例 2</span>
+<span class="en">children have lost the right to wander…</span><span class="arrow"> → </span><span class="en"><strong>the right to wander is taken away from children, and this is why technology attracts many of our youth.</strong></span>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="card">
+<span class="graytag">类型判定 · 定两件事</span>
+<div class="exline">
+<span class="k">判定 ① · 选例子</span>
+<span>材料有没有很强的<strong>现代背景</strong>（科技 / 屏幕 / 网络）？<br />有 → <strong>必须用例子②</strong>；没有 → 用<strong>例子①</strong>。<br />（无现代背景但话题很个人化时，例子②也能用。）</span>
+</div>
+<div class="exline">
+<span class="k">判定 ② · 第三段选词</span>
+<span>观点讲<strong>人</strong>还是讲<strong>事</strong>？<br />讲人 → <span class="en"><strong>people</strong></span> + <span class="en"><strong>act / react</strong></span>；讲事 → <span class="en"><strong>the course of events</strong></span> + <span class="en"><strong>develop</strong></span>。</span>
+</div>
+<button class="jump" data-goto-clmod="liziku">去「例子库」看两个万能例子 →</button>
+</div>
+</div>
+<div class="pager">
+<button data-prev>← 上一页</button>
+<span class="pageno"></span>
+<button data-next>下一页 →</button>
+</div>
+</div>
+</section>
+
+<!-- ===== 材料 · 模板 ===== -->
+<section id="cl-sec-muban" hidden>
+<div class="tplbar">
+<strong style="font-size:16px;">四段模板 · 每句配中文翻译</strong>
+<button class="switch" id="clEnOnlySwitch" aria-pressed="false">只看英文<span class="track"></span></button>
+</div>
+<p class="taphint">点英文句子里的任意单词，页面底部会弹出它的意思；点空白处收起。</p>
+<div class="paratabs" role="tablist" aria-label="材料模板段落">
+<button class="paratab" role="tab" aria-selected="true" data-clpara="0">第 1 段</button>
+<button class="paratab" role="tab" aria-selected="false" data-clpara="1">第 2 段</button>
+<button class="paratab" role="tab" aria-selected="false" data-clpara="2">第 3 段</button>
+<button class="paratab" role="tab" aria-selected="false" data-clpara="3">第 4 段</button>
+</div>
+<div id="clTplWrap">
+<div class="clparapage" data-cl-para-page="0">
+<div class="sent">
+<div class="slabel">句 1 · 引出作者观点</div>
+<p class="en">In the excerpt above, the author generally asserts that <span class="ph-inline">【作者结论句】</span>.</p>
+<p class="zh">在上述选段中，作者总体上声称<span class="ph-inline">【作者结论句】</span>。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>结论句填一个简单句，从材料里按「审题」模块的方法抓现成的；excerpt 是「节选」，别写错。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 立场句</div>
+<p class="en">While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.</p>
+<p class="zh">虽然这一论点在某种程度上确有可取之处，但考虑到作者是在过分简化的基础上得出这一宽泛论断的，我只能部分同意他的观点。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>全篇立场就定在这一句——部分同意；does have 是强调「确实有」。</span></div>
+</div>
+</div>
+</div>
+<div class="clparapage" data-cl-para-page="1" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 认同段</div>
+<p class="en">On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life.</p>
+<p class="zh">一方面，我愿意承认，作者的观点虽然存在一些瑕疵，但在某些情况下是有道理的，因为其背后的内在逻辑与我们日常生活中的常识和经验证据相一致。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>认同的理由永远是这一条——符合常识与经验；例子接在本句之后（三选一，见「例子库」模块）。</span></div>
+</div>
+<button class="jump" data-goto-clmod="liziku">去「例子库」选例子 →</button>
+</div>
+</div>
+<div class="clparapage" data-cl-para-page="2" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 不认同段</div>
+<p class="en">On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables.</p>
+<p class="zh">另一方面，我必须指出，作者过分简化了事情发生的情景与相关变量。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>不认同的核心理由，一切材料通用。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 背景不同，结果未必</div>
+<p class="en">Given their distinctive and diverse background, it is not surprising to discover that <span class="ph-inline">【people / the course of events】</span> may not necessarily <span class="ph-inline">【act / react / develop】</span> in accordance with the author's presumption.</p>
+<p class="zh">考虑到他们独特而多样的背景，不难发现，<span class="ph-inline">【人们 / 事态的发展】</span>未必会按照作者的设想那样<span class="ph-inline">【行动 / 反应 / 发展】</span>。</p>
+<div class="notes">
+<div class="note"><span class="ntag">选词</span><span>讲人的认知、心理、行为选 people，动词在 act（采取行动）与 react（作出反应）里按语境选一；讲客观事物规律选 the course of events + develop。</span></div>
+</div>
+</div>
+</div>
+<div class="clparapage" data-cl-para-page="3" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 总结</div>
+<p class="en">In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it.</p>
+<p class="zh">总之，上面提到的问题是一个复杂的问题，对它不存在简单或绝对的答案。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>一字不变。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 具体情况具体分析</div>
+<p class="en">From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.</p>
+<p class="zh">在我看来，考虑到这一问题复杂的本质，采取具体情况具体分析的方法无疑更为明智。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>全文写不下时，本句可整句删掉，只留句 1 也算总结完。</span></div>
+</div>
+</div>
+</div>
+</div>
+<div class="pager">
+<button id="clParaPrev">← 上一段</button>
+<span class="pageno" id="clParaNo">1 / 4</span>
+<button id="clParaNext">下一段 →</button>
+</div>
+</section>
+
+<!-- ===== 材料 · 例子库 ===== -->
+<section id="cl-sec-liziku" hidden>
+<div class="banner">题目硬性要求有例子——两个万能例子二选一，只写一个<span class="small">写两个字数就超了；实在有更切题的例子可自编 10–20 词，没把握就用现成的。</span></div>
+<div class="pgroup" data-pager="cl-liziku">
+<div class="ppage">
+<div class="card">
+<span class="steptag">规则</span>
+<h3>例子只写一个</h3>
+<p>材料类的题干<strong>硬性要求有相关例子</strong>，不写就丢分。</p>
+<p>模板给了两个万能例子，按材料类型<strong>二选一、只写一个</strong>——两个都写，字数立刻超。</p>
+<p>实在有更切题的例子，可以自行发挥（<strong>10–20 词</strong>）；没把握就用现成的，别冒险。</p>
+<p>例子接在<strong>第二段句 1 之后</strong>。</p>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="sent">
+<div class="slabel">例子 ① · 一般品质 / 事理类（无现代背景时用）</div>
+<p class="en">From the Odyssey to the Historical Records, from Confucius to Plato, instructive stories and thought-provoking proverbs that could exemplify this perspective are too numerous to count.</p>
+<p class="zh">从《奥德赛》到《史记》，从孔子到柏拉图，能够例证这一观点的富有启发性的故事与发人深思的谚语多得数不清。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>书名手写只需首字母大写，不加书名号；这一句的诀窍是堆大写专有名词，阅卷人一看就觉得例子很多，其实一个具体例子都没展开。</span></div>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<div class="sent">
+<div class="slabel">例子 ② · 现代背景类（涉及科技 / 屏幕 / 网络时必须用）</div>
+<p class="en">From the news stories pushed to my screen to the daily lives posted on the WeChat Moments, as a Generation Z and young digital native, I have intimately experienced and witnessed numerous cases that could exemplify this perspective.</p>
+<p class="zh">从推送到我屏幕上的新闻，到发布在微信朋友圈里的日常点滴，作为一名 Z 世代的年轻数字原住民，我近距离地经历并见证了太多能够例证这一观点的事例。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>WeChat Moments 三个词首字母都要大写，朋友圈是 Moments 不是 friend circle；Generation Z 的 Z 大写。</span></div>
+</div>
+</div>
+</div>
+<div class="pager">
+<button data-prev>← 上一页</button>
+<span class="pageno"></span>
+<button data-next>下一页 →</button>
+</div>
+</div>
+</section>
+
+<!-- ===== 材料 · 范文 ===== -->
+<section id="cl-sec-fanwen" hidden>
+<p class="vernote">范文 · <strong>大纲例题两篇 + 模拟题两篇</strong>，全部按模板拼出（材料是文字节选，无原图）</p>
+<div class="paratabs" role="tablist" aria-label="材料范文">
+<button class="paratab" role="tab" aria-selected="true" data-clessay="0">范文一 · 英一例题</button>
+<button class="paratab" role="tab" aria-selected="false" data-clessay="1">范文二 · 英二例题</button>
+<button class="paratab" role="tab" aria-selected="false" data-clessay="2">范文三 · 模拟题 1</button>
+<button class="paratab" role="tab" aria-selected="false" data-clessay="3">范文四 · 模拟题 2</button>
+</div>
+<p class="legend"><b>加粗</b>＝模板原句照抄的部分；<u class="fill">黑底白字</u>＝填入项（结论句、例子、第三段选词）。</p>
+
+<div class="clessay" data-cl-essay-page="0">
+<p class="essaymeta">英一例题 · 承认不确定与错误反而更可信 · 全文 204 词</p>
+<p class="gist"><b>材料主旨：</b>承认不确定、承认错误，反而能提升可信度。<br /><b>结论句填：</b>failure in expertise can be compensated by higher integrity and benevolence（「所以」句，直接抄）<br /><b>例子：</b>①（无现代背景）<br /><b>第三段：</b>people + react（讲人的反应）</p>
+<p class="body"><b>In the excerpt above, the author generally asserts that</b> <u class="fill">failure in expertise can be compensated by higher integrity and benevolence</u><b>. While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.</b></p>
+<p class="body"><b>On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life.</b> <u class="fill">From the Odyssey to the Historical Records, from Confucius to Plato, instructive stories and thought-provoking proverbs that could exemplify this perspective are too numerous to count.</u></p>
+<p class="body"><b>On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. Given their distinctive and diverse background, it is not surprising to discover that</b> <u class="fill">people</u> <b>may not necessarily</b> <u class="fill">react</u> <b>in accordance with the author's presumption.</b></p>
+<p class="body"><b>In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.</b></p>
+</div>
+
+<div class="clessay" data-cl-essay-page="1" hidden>
+<p class="essaymeta">英二例题 · 孩子沉迷科技是因被剥夺了闲逛与同伴社交 · 全文约 222 词</p>
+<p class="gist"><b>材料主旨：</b>孩子沉迷科技，是因为被剥夺了闲逛与同伴社交的权利。<br /><b>结论句填：</b>the right to wander is taken away from children, and this is why technology attracts many of our youth（把原文两句整合又改写的版本）<br /><b>例子：</b>②（有现代背景，必须用）<br /><b>第三段：</b>people + act（讲人的行动）</p>
+<p class="body"><b>In the excerpt above, the author generally asserts that</b> <u class="fill">the right to wander is taken away from children, and this is why technology attracts many of our youth</u><b>. While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.</b></p>
+<p class="body"><b>On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life.</b> <u class="fill">From the news stories pushed to my screen to the daily lives posted on the WeChat Moments, as a Generation Z and young digital native, I have intimately experienced and witnessed numerous cases that could exemplify this perspective.</u></p>
+<p class="body"><b>On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. Given their distinctive and diverse background, it is not surprising to discover that</b> <u class="fill">people</u> <b>may not necessarily</b> <u class="fill">act</u> <b>in accordance with the author's presumption.</b></p>
+<p class="body"><b>In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.</b></p>
+<p class="gist"><b>注意：</b>英二写不下时，可删第 4 段第 2 句（From my perspective…），只留第 1 句也算总结完。</p>
+</div>
+
+<div class="clessay" data-cl-essay-page="2" hidden>
+<p class="essaymeta">模拟题 1 · 改编自 2009 年英一阅读 · 穷国应先发展正规教育还是职业培训</p>
+<p class="gist"><b>材料主旨：</b>穷国不必先等正规教育普及，在岗职业培训就能大幅提高生产率与生活水平。<br /><b>结论句填：</b>workers in all countries can receive vocational training on the job to achieve radically higher productivity and, as a result, radically higher standards of living<br /><b>例子：</b>①（无现代背景）<br /><b>第三段：</b>the course of events + develop（这篇讲的是事物规律，不是人）</p>
+<p class="body"><b>In the excerpt above, the author generally asserts that</b> <u class="fill">workers in all countries can receive vocational training on the job to achieve radically higher productivity and, as a result, radically higher standards of living</u><b>. While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.</b></p>
+<p class="body"><b>On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life.</b> <u class="fill">From the Odyssey to the Historical Records, from Confucius to Plato, instructive stories and thought-provoking proverbs that could exemplify this perspective are too numerous to count.</u></p>
+<p class="body"><b>On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. Given their distinctive and diverse background, it is not surprising to discover that</b> <u class="fill">the course of events</u> <b>may not necessarily</b> <u class="fill">develop</u> <b>in accordance with the author's presumption.</b></p>
+<p class="body"><b>In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.</b></p>
+</div>
+
+<div class="clessay" data-cl-essay-page="3" hidden>
+<p class="essaymeta">模拟题 2 · 改编自 2014 年英二阅读《Happy Money》· 钱花在体验上比买东西更值</p>
+<p class="gist"><b>材料主旨：</b>把钱花在体验上（旅行、美食、电影），比花在买东西上更划算、更快乐。<br /><b>结论句填：</b>it is far better to spend money on experiences than on material purchases（由原文「所以」句提炼）<br /><b>例子：</b>①（②也能用）<br /><b>第三段：</b>people + react（讲人的反应）</p>
+<p class="body"><b>In the excerpt above, the author generally asserts that</b> <u class="fill">it is far better to spend money on experiences than on material purchases</u><b>. While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.</b></p>
+<p class="body"><b>On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life.</b> <u class="fill">From the Odyssey to the Historical Records, from Confucius to Plato, instructive stories and thought-provoking proverbs that could exemplify this perspective are too numerous to count.</u></p>
+<p class="body"><b>On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. Given their distinctive and diverse background, it is not surprising to discover that</b> <u class="fill">people</u> <b>may not necessarily</b> <u class="fill">react</u> <b>in accordance with the author's presumption.</b></p>
+<p class="body"><b>In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.</b></p>
+</div>
+</section>
+
+<!-- ===== 材料 · 拼文 ===== -->
+<section id="cl-sec-pinwen" hidden>
+<div class="field">
+<label for="clConclusion">作者结论句（一整句，从材料里抓现成的，抓法看「审题」）</label>
+<textarea id="clConclusion" class="en" placeholder="如 failure in expertise can be compensated by higher integrity and benevolence" autocomplete="off"></textarea>
+</div>
+<div class="optgroup">
+<div class="glabel">例子（只写一个，接在第二段句 1 之后）</div>
+<div class="clopts" data-clopt="ex">
+<button class="opt" aria-pressed="true" data-val="ex1">例子① · 无现代背景</button>
+<button class="opt" aria-pressed="false" data-val="ex2">例子② · 现代背景</button>
+<button class="opt" aria-pressed="false" data-val="custom">自定义 · 自编 10–20 词</button>
+</div>
+</div>
+<div class="field" id="clCustomWrap" hidden>
+<label for="clCustomEx">自定义例子句（10–20 词，没把握就别用）</label>
+<input type="text" id="clCustomEx" class="en" placeholder="如 Many students around me, for example, learn better by doing than by listening" autocomplete="off" />
+</div>
+<div class="optgroup">
+<div class="glabel">对象类型（决定第三段句 2 选词）</div>
+<div class="clopts" data-clopt="obj">
+<button class="opt" aria-pressed="true" data-val="people-act">讲人 · people + act</button>
+<button class="opt" aria-pressed="false" data-val="people-react">讲人 · people + react</button>
+<button class="opt" aria-pressed="false" data-val="events-develop">讲事 · the course of events + develop</button>
+</div>
+</div>
+<div class="wcbar">
+<span class="wc"><span id="clWcNum">0</span> 词</span>
+<span class="target">英二至少 150 词 · 约 200–220 词为宜</span>
+<span class="hint" id="clWcHint"></span>
+</div>
+<div class="preview" id="clPreview"></div>
+<button class="copybtn" id="clCopyBtn">复制全文</button>
+</section>
 </div>
 </main>
 
@@ -1610,7 +1943,8 @@ font-size:16.5px; font-weight:800;
 var LS_KEY = "da-zuo-wen-mo-ban-pos";
 var state = { tab:"tuhua", mod:"shenti", para:0, essay:0, tver:"ours", pver:"ours",
 ctmod:"shenti", ctpara:0, ctessay:0, ctver:"ours", ctpver:"ours",
-pages:{ shenti:0, cixiang:0, miaotu:0, "ct-shenti":0, "ct-miaotu":0}};
+clmod:"shenti", clpara:0, clessay:0,
+pages:{ shenti:0, cixiang:0, miaotu:0, "ct-shenti":0, "ct-miaotu":0, "cl-shenti":0, "cl-liziku":0}};
 try{
 var saved = JSON.parse(localStorage.getItem(LS_KEY) || "null");
 if(saved){
@@ -1625,6 +1959,9 @@ if(typeof saved.ctpara === "number") state.ctpara = Math.min(2, Math.max(0, save
 if(typeof saved.ctessay === "number") state.ctessay = Math.min(2, Math.max(0, saved.ctessay));
 if(saved.ctver === "monkey" || saved.ctver === "ours") state.ctver = saved.ctver;
 if(saved.ctpver === "monkey" || saved.ctpver === "ours") state.ctpver = saved.ctpver;
+if(["shenti","muban","liziku","fanwen","pinwen"].indexOf(saved.clmod) >= 0) state.clmod = saved.clmod;
+if(typeof saved.clpara === "number") state.clpara = Math.min(3, Math.max(0, saved.clpara));
+if(typeof saved.clessay === "number") state.clessay = Math.min(3, Math.max(0, saved.clessay));
 if(saved.pages){ for(var k in state.pages){ if(typeof saved.pages[k] === "number") state.pages[k] = saved.pages[k];}}
 }
 }catch(e){}
@@ -2037,6 +2374,37 @@ var CT_OURS_DICT = {
 "can":"能、可以","do":"做","make":"使、让；做出","these":"这些","what's more":"此外"
 };
 for(var ok2 in CT_OURS_DICT){ if(!(ok2 in DICT)) DICT[ok2] = CT_OURS_DICT[ok2]; }
+var CL_DICT = {
+"excerpt":"节选","asserts":"声称、断言","generally":"总体上","argument":"论点",
+"merit":"可取之处","broad":"宽泛的","assertion":"论断","oversimplified":"过分简化的",
+"partially":"部分地","admit":"承认","statement":"观点、陈述",
+"suffering":"受…之苦（suffering from 存在、带有）","flaws":"瑕疵","sensible":"有道理的",
+"implicit":"内在的","rationale":"逻辑、依据","accords":"与…一致（accords with）",
+"common sense":"常识","empirical":"经验性的","evidence":"证据",
+"odyssey":"《奥德赛》（the Odyssey）","historical records":"《史记》（the Historical Records）",
+"records":"记录（Historical Records 《史记》）","confucius":"孔子","plato":"柏拉图",
+"instructive":"有启发性的","proverbs":"谚语、格言","exemplify":"例证、证明",
+"numerous":"众多的","pushed":"推送的","screen":"屏幕","posted":"发布的",
+"moments":"朋友圈（WeChat Moments 微信朋友圈）","wechat":"微信（WeChat）",
+"generation z":"Z 世代（Generation Z）","generation":"一代（Generation Z Z 世代）",
+"digital native":"数字原住民","digital":"数字的","native":"原住民（digital native 数字原住民）",
+"intimately":"近距离地","witnessed":"见证","cases":"事例","bound":"必须（be bound to）",
+"point out":"指出","oversimplifies":"过分简化","context":"情景、背景","variables":"变量",
+"distinctive":"独特的","diverse":"多样的","surprising":"令人意外的","discover":"发现",
+"course":"进程（the course of events 事态的发展）","the course of events":"事态的发展",
+"necessarily":"必然地","react":"反应","develop":"发展",
+"accordance":"一致（in accordance with 按照）","in accordance with":"按照",
+"presumption":"设想、推测","complex":"复杂的","absolute":"绝对的","complicated":"复杂的",
+"advisable":"明智的","approach":"方法","wander":"闲逛、漫步",
+"author's":"作者的","considering":"考虑到","comes":"得出（comes to this assertion 得出这一论断）",
+"basis":"基础","opinion":"观点","agree":"同意","although":"虽然","where":"在…情况下",
+"daily":"日常的","life":"生活","given":"考虑到（given 鉴于、考虑到）","background":"背景",
+"answers":"答案","nature":"本质","certainly":"无疑、确实","experienced":"经历",
+"stories":"故事、报道","news":"新闻","too":"太、过于（too numerous to count 多得数不清）",
+"count":"数、清点（too numerous to count 多得数不清）","on the one hand":"一方面",
+"relevant":"相关的","simple":"简单的","issue":"问题"
+};
+for(var clk in CL_DICT){ if(!(clk in DICT)) DICT[clk] = CL_DICT[clk]; }
 DICT["common"] = "共同的；普遍的、常见的（a common one 一种普遍做法）";
 var FALLBACK_MEAN = "这个词在标注里有讲解——看这句下面的用法标注（选词 / 填空 / 注意）。";
 var PHRASES = Object.keys(DICT).filter(function(k){ return k.indexOf(" ") >= 0; })
@@ -2106,7 +2474,7 @@ p.insertBefore(document.createTextNode(part), node);
 p.removeChild(node);
 });
 }
-document.querySelectorAll("#mod-muban .sent .en, #ct-sec-muban .sent .en, #ct-sec-shuang .sent .en").forEach(tokenizeEn);
+document.querySelectorAll("#mod-muban .sent .en, #ct-sec-muban .sent .en, #ct-sec-shuang .sent .en, #cl-sec-muban .sent .en, #cl-sec-liziku .sent .en").forEach(tokenizeEn);
 
 var defbar = document.getElementById("defbar");
 var defWord = document.getElementById("defWord");
@@ -2349,6 +2717,141 @@ renderCtEssay();
 }
 ctpverTabs.forEach(function(t){ t.addEventListener("click", function(){ showCtpver(t.getAttribute("data-ctpver"));});});
 
+/* ---------- 材料类：二级模块 ---------- */
+var clmods = Array.prototype.slice.call(document.querySelectorAll(".clmod"));
+function showClMod(name){
+state.clmod = name; save();
+clmods.forEach(function(m){ m.setAttribute("aria-selected", m.getAttribute("data-clmod") === name? "true": "false");});
+["shenti","muban","liziku","fanwen","pinwen"].forEach(function(n){
+document.getElementById("cl-sec-" + n).hidden = (n!== name);
+});
+window.scrollTo(0,0);
+}
+clmods.forEach(function(m){ m.addEventListener("click", function(){ showClMod(m.getAttribute("data-clmod"));});});
+document.querySelectorAll("[data-goto-clmod]").forEach(function(b){
+b.addEventListener("click", function(){ showClMod(b.getAttribute("data-goto-clmod"));});
+});
+
+/* ---------- 材料类：模板段落分页 + 只看英文 ---------- */
+var clParaTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-clpara]"));
+var clParaPages = Array.prototype.slice.call(document.querySelectorAll(".clparapage"));
+var clParaPrev = document.getElementById("clParaPrev");
+var clParaNext = document.getElementById("clParaNext");
+var clParaNo = document.getElementById("clParaNo");
+function showClPara(i){
+state.clpara = Math.min(3, Math.max(0, i)); save();
+clParaTabs.forEach(function(t){ t.setAttribute("aria-selected", Number(t.getAttribute("data-clpara")) === state.clpara? "true": "false");});
+clParaPages.forEach(function(p){ p.hidden = Number(p.getAttribute("data-cl-para-page"))!== state.clpara;});
+clParaNo.textContent = (state.clpara + 1) + " / 4";
+clParaPrev.disabled = (state.clpara === 0);
+clParaNext.disabled = (state.clpara === 3);
+}
+clParaTabs.forEach(function(t){ t.addEventListener("click", function(){ showClPara(Number(t.getAttribute("data-clpara")));});});
+clParaPrev.addEventListener("click", function(){ showClPara(state.clpara - 1);});
+clParaNext.addEventListener("click", function(){ showClPara(state.clpara + 1);});
+
+var clEnSwitch = document.getElementById("clEnOnlySwitch");
+clEnSwitch.addEventListener("click", function(){
+var on = clEnSwitch.getAttribute("aria-pressed") === "true";
+clEnSwitch.setAttribute("aria-pressed", on? "false": "true");
+document.getElementById("cl-sec-muban").classList.toggle("enonly",!on);
+});
+
+/* ---------- 材料类：范文切换 ---------- */
+var clEssayTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-clessay]"));
+var clEssayPages = Array.prototype.slice.call(document.querySelectorAll(".clessay"));
+function showClEssay(i){
+state.clessay = Math.min(3, Math.max(0, i)); save();
+clEssayTabs.forEach(function(t){ t.setAttribute("aria-selected", Number(t.getAttribute("data-clessay")) === state.clessay? "true": "false");});
+clEssayPages.forEach(function(p){ p.hidden = Number(p.getAttribute("data-cl-essay-page"))!== state.clessay;});
+}
+clEssayTabs.forEach(function(t){ t.addEventListener("click", function(){ showClEssay(Number(t.getAttribute("data-clessay")));});});
+
+/* ---------- 材料类：拼文 ---------- */
+var clchoice = { ex:"ex1", obj:"people-act" };
+var CL_EX1 = "From the Odyssey to the Historical Records, from Confucius to Plato, instructive stories and thought-provoking proverbs that could exemplify this perspective are too numerous to count.";
+var CL_EX2 = "From the news stories pushed to my screen to the daily lives posted on the WeChat Moments, as a Generation Z and young digital native, I have intimately experienced and witnessed numerous cases that could exemplify this perspective.";
+document.querySelectorAll(".clopts").forEach(function(group){
+var key = group.getAttribute("data-clopt");
+group.querySelectorAll(".opt").forEach(function(btn){
+btn.addEventListener("click", function(){
+group.querySelectorAll(".opt").forEach(function(b){ b.setAttribute("aria-pressed","false");});
+btn.setAttribute("aria-pressed","true");
+clchoice[key] = btn.getAttribute("data-val");
+document.getElementById("clCustomWrap").hidden = (clchoice.ex!== "custom");
+renderClEssay();
+});
+});
+});
+function clEl(id){ return document.getElementById(id); }
+clEl("clConclusion").addEventListener("input", renderClEssay);
+clEl("clCustomEx").addEventListener("input", renderClEssay);
+var clPlainText = "";
+function renderClEssay(){
+var conc = cleanDesc(clEl("clConclusion").value);
+var concH = conc? '<span class="filled">' + esc(conc) + '</span>': '<span class="ph">【作者结论句】</span>';
+var concT = conc? conc: "";
+var exRaw = clchoice.ex === "ex1"? CL_EX1: (clchoice.ex === "ex2"? CL_EX2: clEl("clCustomEx").value);
+var exCore = cleanDesc(exRaw);
+var exT = exCore? exCore + ".": "";
+var exH = exCore? '<span class="filled">' + esc(exCore) + '</span>.': '<span class="ph">【例子句】</span>';
+var objMap = {
+"people-act": ["people","act"],
+"people-react": ["people","react"],
+"events-develop": ["the course of events","develop"]
+};
+var om = objMap[clchoice.obj] || objMap["people-act"];
+function build(html){
+var cH = html? concH: concT;
+var eH = html? exH: exT;
+var oH = html? '<span class="filled">' + om[0] + '</span>': om[0];
+var vH = html? '<span class="filled">' + om[1] + '</span>': om[1];
+var p1 = "In the excerpt above, the author generally asserts that " + cH + ". "
++ "While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.";
+var p2 = "On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life."
++ (eH? " " + eH: "");
+var p2full = p2;
+var p3 = "On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. "
++ "Given their distinctive and diverse background, it is not surprising to discover that " + oH
++ " may not necessarily " + vH + " in accordance with the author's presumption.";
+var p4 = "In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. "
++ "From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.";
+return [p1, p2full, p3, p4];
+}
+var hp = build(true), tp = build(false);
+clPlainText = tp.join("\n\n");
+clEl("clPreview").innerHTML = hp.map(function(p){ return "<p>" + p + "</p>";}).join("");
+var words = clPlainText.split(/\s+/).filter(function(x){ return x.length > 0;}).length;
+clEl("clWcNum").textContent = words;
+var hint = clEl("clWcHint");
+if(!conc) hint.textContent = "先填结论句——全文只有这一句要自己从材料里抓";
+else if(words < 150) hint.textContent = "还差 " + (150 - words) + " 词才到英二最低线——结论句可拼长一点，或把例子写足";
+else if(words < 200) hint.textContent = "已过英二 150 词线，但偏短——约 200–220 词更稳";
+else if(words > 220) hint.textContent = "超了 " + (words - 220) + " 词——写不下时删第 4 段最后一句（From my perspective…）";
+else hint.textContent = "在 200–220 词的合适范围";
+}
+renderClEssay();
+
+var clCopyBtn = document.getElementById("clCopyBtn");
+clCopyBtn.addEventListener("click", function(){
+function done(){
+clCopyBtn.textContent = "已复制 ✓";
+setTimeout(function(){ clCopyBtn.textContent = "复制全文";}, 1600);
+}
+if(navigator.clipboard && navigator.clipboard.writeText){
+navigator.clipboard.writeText(clPlainText).then(done, function(){ clFallback();});
+} else { clFallback();}
+function clFallback(){
+var ta = document.createElement("textarea");
+ta.value = clPlainText;
+ta.style.position = "fixed"; ta.style.opacity = "0";
+document.body.appendChild(ta);
+ta.select();
+try{ document.execCommand("copy"); done();}catch(e){}
+document.body.removeChild(ta);
+}
+});
+
 /* ---------- 恢复上次位置 ---------- */
 showTab(state.tab);
 showMod(state.mod);
@@ -2360,6 +2863,9 @@ showCtver(state.ctver);
 showCtPara(state.ctpara);
 showCtEssay(state.ctessay);
 showCtpver(state.ctpver);
+showClMod(state.clmod);
+showClPara(state.clpara);
+showClEssay(state.clessay);
 })();
 </script>
 </body>
