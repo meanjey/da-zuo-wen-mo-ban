@@ -1717,6 +1717,10 @@ font-size:16.5px; font-weight:800;
 
 <!-- ===== 材料 · 模板 ===== -->
 <section id="cl-sec-muban" hidden>
+<div class="paratabs" role="tablist" aria-label="材料模板版本">
+<button class="paratab" role="tab" aria-selected="true" data-clver="ours">我们版</button>
+<button class="paratab" role="tab" aria-selected="false" data-clver="monkey">Monkey 原版</button>
+</div>
 <div class="tplbar">
 <strong style="font-size:16px;">四段模板 · 每句配中文翻译</strong>
 <button class="switch" id="clEnOnlySwitch" aria-pressed="false">只看英文<span class="track"></span></button>
@@ -1729,7 +1733,7 @@ font-size:16.5px; font-weight:800;
 <button class="paratab" role="tab" aria-selected="false" data-clpara="3">第 4 段</button>
 </div>
 <div id="clTplWrap">
-<div class="clparapage" data-cl-para-page="0">
+<div class="clparapage" data-cl-para-page="0" data-cl-ver="monkey">
 <div class="sent">
 <div class="slabel">句 1 · 引出作者观点</div>
 <p class="en">In the excerpt above, the author generally asserts that <span class="ph-inline">【作者结论句】</span>.</p>
@@ -1747,7 +1751,7 @@ font-size:16.5px; font-weight:800;
 </div>
 </div>
 </div>
-<div class="clparapage" data-cl-para-page="1" hidden>
+<div class="clparapage" data-cl-para-page="1" data-cl-ver="monkey" hidden>
 <div class="sent">
 <div class="slabel">句 1 · 认同段</div>
 <p class="en">On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life.</p>
@@ -1758,7 +1762,7 @@ font-size:16.5px; font-weight:800;
 <button class="jump" data-goto-clmod="liziku">去「例子库」选例子 →</button>
 </div>
 </div>
-<div class="clparapage" data-cl-para-page="2" hidden>
+<div class="clparapage" data-cl-para-page="2" data-cl-ver="monkey" hidden>
 <div class="sent">
 <div class="slabel">句 1 · 不认同段</div>
 <p class="en">On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables.</p>
@@ -1776,7 +1780,7 @@ font-size:16.5px; font-weight:800;
 </div>
 </div>
 </div>
-<div class="clparapage" data-cl-para-page="3" hidden>
+<div class="clparapage" data-cl-para-page="3" data-cl-ver="monkey" hidden>
 <div class="sent">
 <div class="slabel">句 1 · 总结</div>
 <p class="en">In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it.</p>
@@ -1791,6 +1795,105 @@ font-size:16.5px; font-weight:800;
 <p class="zh">在我看来，考虑到这一问题复杂的本质，采取具体情况具体分析的方法无疑更为明智。</p>
 <div class="notes">
 <div class="note"><span class="ntag">注意</span><span>全文写不下时，本句可整句删掉，只留句 1 也算总结完。</span></div>
+</div>
+</div>
+</div>
+<!-- ===== 材料我们版 · 第1段 ===== -->
+<div class="clparapage" data-cl-para-page="0" data-cl-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 引出作者观点</div>
+<p class="en">In the passage above, the author mainly argues that <span class="ph-inline">【作者结论句】</span>.</p>
+<p class="zh">在上述文章中，作者主要论证道<span class="ph-inline">【作者结论句】</span>。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>填法与原版完全相同（从材料抓研究结论句或「所以」句）；passage、argues 是更顺口的说法。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 立场句</div>
+<p class="en">While this argument does make sense in some ways, the author reaches such a broad conclusion after looking at only a small part of a much bigger picture, so I can only agree with him in part.</p>
+<p class="zh">虽然这一论点在某些方面确实讲得通，但作者只看了大图景的一小部分就得出了如此宽泛的结论，所以我只能部分同意他。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>立场仍是部分同意；原版的 on an oversimplified basis 换成「只看了一小部分图景」，意思一样。</span></div>
+</div>
+</div>
+</div>
+<!-- ===== 材料我们版 · 第2段 ===== -->
+<div class="clparapage" data-cl-para-page="1" data-cl-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 认同段</div>
+<p class="en">On the one hand, I have to admit that the author's view, though not perfect, does hold in some situations.</p>
+<p class="zh">一方面，我不得不承认，作者的观点虽然并不完美，但在某些情况下确实成立。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版四行长句拆短；does hold 保留强调味道。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 符合常识经验</div>
+<p class="en">The reason is simple: the logic behind it agrees with the common sense and the experience of our daily life.</p>
+<p class="zh">原因很简单：其背后的逻辑与我们日常生活中的常识和经验相符。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版的 implicit rationale、empirical evidence 换成熟词；例子接在本句之后（三选一）。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">例子 ① · 我们版（无现代背景时用）</div>
+<p class="en">History books and great thinkers, from Confucius in the East to Socrates in the West, have left us countless stories and sayings that support this view.</p>
+<p class="zh">从东方的孔子到西方的苏格拉底，历史书籍与伟大思想家们给我们留下了无数支持这一观点的故事与名言。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>堆专有名词的诀窍保留，人选换成孔子与苏格拉底（苏格拉底「我唯一知道的就是我一无所知」正对诚实类材料）。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">例子 ② · 我们版（现代背景时用）</div>
+<p class="en">As a young person who grew up with the Internet, I have seen this again and again: in the news on my phone, and in the daily posts my friends share on WeChat.</p>
+<p class="zh">作为一个伴着互联网长大的年轻人，我一次又一次地看到这一点：出现在我手机上的新闻里，也出现在朋友们发在微信上的日常动态里。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>Generation Z、digital native 那串称号砍掉了，只留新闻与微信两个点。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">例子 ③ · 自行发挥</div>
+<div class="notes">
+<div class="note"><span class="ntag">说明</span><span>自行发挥，规则同原版（实在有更切题的例子可自编 10–20 词，没把握就用现成的）。</span></div>
+</div>
+</div>
+<button class="jump" data-goto-clmod="liziku">去「例子库」选例子 →</button>
+</div>
+<!-- ===== 材料我们版 · 第3段 ===== -->
+<div class="clparapage" data-cl-para-page="2" data-cl-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 不认同段</div>
+<p class="en">On the other hand, I must point out that the author takes too simple a view of the problem and ignores the many factors around it.</p>
+<p class="zh">另一方面，我必须指出，作者对这个问题的看法过于简单，忽略了其周围的诸多因素。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版 oversimplifies the context and relevant variables 的大白话版，意思不变。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 人人不同，结果未必</div>
+<p class="en">Since every person and every situation is different, it should not surprise us if <span class="ph-inline">【people / the course of events】</span> do not necessarily <span class="ph-inline">【act / react / develop】</span> in the way the author expects.</p>
+<p class="zh">既然每个人、每种情况都不相同，如果<span class="ph-inline">【人们 / 事态的发展】</span>未必会按作者预想的那样<span class="ph-inline">【行动 / 反应 / 发展】</span>，我们也不应感到意外。</p>
+<div class="notes">
+<div class="note"><span class="ntag">选词</span><span>规则同原版（讲人 people + act/react，讲事 the course of events + develop）；in accordance with the author's presumption 换成 in the way the author expects。</span></div>
+</div>
+</div>
+</div>
+<!-- ===== 材料我们版 · 第4段 ===== -->
+<div class="clparapage" data-cl-para-page="3" data-cl-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 总结</div>
+<p class="en">In conclusion, the issue above is a truly complex one, and no simple or absolute answer can be found for it.</p>
+<p class="zh">总之，上面这个问题确实复杂，对它找不到简单或绝对的答案。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>后半句换成被动式说法，结构还在。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 具体情况具体分析</div>
+<p class="en">In my view, given how complex it is, the wiser way is to deal with each case according to its own situation.</p>
+<p class="zh">在我看来，鉴于它如此复杂，更明智的做法是根据每种情况自身的特点来处理。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>case-by-case approach 是原版最出名的指纹句，这里不用那个成句，意思仍是具体情况具体分析；写不下可整句删掉的规则同原版。</span></div>
 </div>
 </div>
 </div>
@@ -1833,6 +1936,28 @@ font-size:16.5px; font-weight:800;
 <p class="zh">从推送到我屏幕上的新闻，到发布在微信朋友圈里的日常点滴，作为一名 Z 世代的年轻数字原住民，我近距离地经历并见证了太多能够例证这一观点的事例。</p>
 <div class="notes">
 <div class="note"><span class="ntag">注意</span><span>WeChat Moments 三个词首字母都要大写，朋友圈是 Moments 不是 friend circle；Generation Z 的 Z 大写。</span></div>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<span class="graytag">我们版</span>
+<div class="sent">
+<div class="slabel">例子 ① · 我们版（无现代背景时用）</div>
+<p class="en">History books and great thinkers, from Confucius in the East to Socrates in the West, have left us countless stories and sayings that support this view.</p>
+<p class="zh">从东方的孔子到西方的苏格拉底，历史书籍与伟大思想家们给我们留下了无数支持这一观点的故事与名言。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>堆专有名词的诀窍保留，人选换成孔子与苏格拉底（苏格拉底「我唯一知道的就是我一无所知」正对诚实类材料）。</span></div>
+</div>
+</div>
+</div>
+<div class="ppage" hidden>
+<span class="graytag">我们版</span>
+<div class="sent">
+<div class="slabel">例子 ② · 我们版（现代背景时用）</div>
+<p class="en">As a young person who grew up with the Internet, I have seen this again and again: in the news on my phone, and in the daily posts my friends share on WeChat.</p>
+<p class="zh">作为一个伴着互联网长大的年轻人，我一次又一次地看到这一点：出现在我手机上的新闻里，也出现在朋友们发在微信上的日常动态里。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>Generation Z、digital native 那串称号砍掉了，只留新闻与微信两个点。</span></div>
 </div>
 </div>
 </div>
@@ -1895,6 +2020,10 @@ font-size:16.5px; font-weight:800;
 
 <!-- ===== 材料 · 拼文 ===== -->
 <section id="cl-sec-pinwen" hidden>
+<div class="paratabs" role="tablist" aria-label="材料拼文版本">
+<button class="paratab" role="tab" aria-selected="true" data-clpver="ours">我们版</button>
+<button class="paratab" role="tab" aria-selected="false" data-clpver="monkey">Monkey 原版</button>
+</div>
 <div class="field">
 <label for="clConclusion">作者结论句（一整句，从材料里抓现成的，抓法看「审题」）</label>
 <textarea id="clConclusion" class="en" placeholder="如 failure in expertise can be compensated by higher integrity and benevolence" autocomplete="off"></textarea>
@@ -1943,7 +2072,7 @@ font-size:16.5px; font-weight:800;
 var LS_KEY = "da-zuo-wen-mo-ban-pos";
 var state = { tab:"tuhua", mod:"shenti", para:0, essay:0, tver:"ours", pver:"ours",
 ctmod:"shenti", ctpara:0, ctessay:0, ctver:"ours", ctpver:"ours",
-clmod:"shenti", clpara:0, clessay:0,
+clmod:"shenti", clpara:0, clessay:0, clver:"ours", clpver:"ours",
 pages:{ shenti:0, cixiang:0, miaotu:0, "ct-shenti":0, "ct-miaotu":0, "cl-shenti":0, "cl-liziku":0}};
 try{
 var saved = JSON.parse(localStorage.getItem(LS_KEY) || "null");
@@ -1962,6 +2091,8 @@ if(saved.ctpver === "monkey" || saved.ctpver === "ours") state.ctpver = saved.ct
 if(["shenti","muban","liziku","fanwen","pinwen"].indexOf(saved.clmod) >= 0) state.clmod = saved.clmod;
 if(typeof saved.clpara === "number") state.clpara = Math.min(3, Math.max(0, saved.clpara));
 if(typeof saved.clessay === "number") state.clessay = Math.min(3, Math.max(0, saved.clessay));
+if(saved.clver === "monkey" || saved.clver === "ours") state.clver = saved.clver;
+if(saved.clpver === "monkey" || saved.clpver === "ours") state.clpver = saved.clpver;
 if(saved.pages){ for(var k in state.pages){ if(typeof saved.pages[k] === "number") state.pages[k] = saved.pages[k];}}
 }
 }catch(e){}
@@ -2405,6 +2536,35 @@ var CL_DICT = {
 "relevant":"相关的","simple":"简单的","issue":"问题"
 };
 for(var clk in CL_DICT){ if(!(clk in DICT)) DICT[clk] = CL_DICT[clk]; }
+var CL_OURS_DICT = {
+"passage":"文章、段落","mainly":"主要地","argues":"论证、主张",
+"reaches":"得出（reach a conclusion 得出结论）","reach a conclusion":"得出结论",
+"a much bigger picture":"更大的图景","much bigger picture":"更大的图景","bigger":"更大的",
+"in part":"部分地","part":"部分（in part 部分地）",
+"hold":"成立（does hold 确实成立）","does hold":"确实成立",
+"situations":"情况","situation":"情况","logic":"逻辑",
+"agrees with":"与…相符","agrees":"与…相符（agrees with）","experience":"经验、经历",
+"thinkers":"思想家","east":"东方（the East）","west":"西方（the West）","socrates":"苏格拉底",
+"countless":"无数的","sayings":"名言","support":"支持",
+"grew up":"成长（grow up 长大）","grow up":"长大","grew":"成长（grew up 长大）",
+"internet":"互联网","again and again":"一次又一次","again":"再一次（again and again 一次又一次）",
+"posts":"动态、帖子","share":"分享","view":"看法（a view of 对…的看法）",
+"ignores":"忽略","expects":"预想、期望","expect":"预想、期望",
+"found":"被找到（can be found 能够找到）","can be found":"能够找到",
+"wiser":"更明智的","deal with":"处理","deal":"处理（deal with 处理）",
+"according to":"根据","own":"自身的",
+"looking":"看（after looking at 只看了…之后）","only":"只、仅仅","small":"小的","such":"如此的",
+"him":"他（宾格）","his":"他的","perfect":"完美的","though":"虽然","have to":"不得不、必须",
+"books":"书籍","history":"历史（History books 历史书籍）","great":"伟大的","left":"留下（have left us 留给我们）",
+"have seen":"见过、看到过","friends":"朋友们","phone":"手机",
+"surprise":"使意外（should not surprise us 不应让我们感到意外）",
+"way":"样子、方式（in the way the author expects 按作者预想的那样）",
+"each":"每一个、每种（each case 每种情况）","case":"情况、个案",
+"no":"没有（no simple or absolute answer 没有简单或绝对的答案）","answer":"答案",
+"its":"它的","how":"多么、如何（how complex it is 它有多复杂）","not":"不",
+"author":"作者","every":"每一个","person":"人","different":"不同的","many":"许多","around":"周围的"
+};
+for(var cok in CL_OURS_DICT){ if(!(cok in DICT)) DICT[cok] = CL_OURS_DICT[cok]; }
 DICT["common"] = "共同的；普遍的、常见的（a common one 一种普遍做法）";
 var FALLBACK_MEAN = "这个词在标注里有讲解——看这句下面的用法标注（选词 / 填空 / 注意）。";
 var PHRASES = Object.keys(DICT).filter(function(k){ return k.indexOf(" ") >= 0; })
@@ -2741,7 +2901,7 @@ var clParaNo = document.getElementById("clParaNo");
 function showClPara(i){
 state.clpara = Math.min(3, Math.max(0, i)); save();
 clParaTabs.forEach(function(t){ t.setAttribute("aria-selected", Number(t.getAttribute("data-clpara")) === state.clpara? "true": "false");});
-clParaPages.forEach(function(p){ p.hidden = Number(p.getAttribute("data-cl-para-page"))!== state.clpara;});
+clParaPages.forEach(function(p){ p.hidden = !(p.getAttribute("data-cl-ver") === state.clver && Number(p.getAttribute("data-cl-para-page")) === state.clpara);});
 clParaNo.textContent = (state.clpara + 1) + " / 4";
 clParaPrev.disabled = (state.clpara === 0);
 clParaNext.disabled = (state.clpara === 3);
@@ -2749,6 +2909,15 @@ clParaNext.disabled = (state.clpara === 3);
 clParaTabs.forEach(function(t){ t.addEventListener("click", function(){ showClPara(Number(t.getAttribute("data-clpara")));});});
 clParaPrev.addEventListener("click", function(){ showClPara(state.clpara - 1);});
 clParaNext.addEventListener("click", function(){ showClPara(state.clpara + 1);});
+
+/* ---------- 材料类：模板版本切换 ---------- */
+var clverTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-clver]"));
+function showClver(v){
+state.clver = (v === "monkey")? "monkey": "ours"; save();
+clverTabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-clver") === state.clver? "true": "false");});
+showClPara(state.clpara);
+}
+clverTabs.forEach(function(t){ t.addEventListener("click", function(){ showClver(t.getAttribute("data-clver"));});});
 
 var clEnSwitch = document.getElementById("clEnOnlySwitch");
 clEnSwitch.addEventListener("click", function(){
@@ -2771,6 +2940,8 @@ clEssayTabs.forEach(function(t){ t.addEventListener("click", function(){ showClE
 var clchoice = { ex:"ex1", obj:"people-act" };
 var CL_EX1 = "From the Odyssey to the Historical Records, from Confucius to Plato, instructive stories and thought-provoking proverbs that could exemplify this perspective are too numerous to count.";
 var CL_EX2 = "From the news stories pushed to my screen to the daily lives posted on the WeChat Moments, as a Generation Z and young digital native, I have intimately experienced and witnessed numerous cases that could exemplify this perspective.";
+var CL_EX1_OURS = "History books and great thinkers, from Confucius in the East to Socrates in the West, have left us countless stories and sayings that support this view.";
+var CL_EX2_OURS = "As a young person who grew up with the Internet, I have seen this again and again: in the news on my phone, and in the daily posts my friends share on WeChat.";
 document.querySelectorAll(".clopts").forEach(function(group){
 var key = group.getAttribute("data-clopt");
 group.querySelectorAll(".opt").forEach(function(btn){
@@ -2791,7 +2962,7 @@ function renderClEssay(){
 var conc = cleanDesc(clEl("clConclusion").value);
 var concH = conc? '<span class="filled">' + esc(conc) + '</span>': '<span class="ph">【作者结论句】</span>';
 var concT = conc? conc: "";
-var exRaw = clchoice.ex === "ex1"? CL_EX1: (clchoice.ex === "ex2"? CL_EX2: clEl("clCustomEx").value);
+var exRaw = clchoice.ex === "ex1"? (state.clpver === "ours"? CL_EX1_OURS: CL_EX1): (clchoice.ex === "ex2"? (state.clpver === "ours"? CL_EX2_OURS: CL_EX2): clEl("clCustomEx").value);
 var exCore = cleanDesc(exRaw);
 var exT = exCore? exCore + ".": "";
 var exH = exCore? '<span class="filled">' + esc(exCore) + '</span>.': '<span class="ph">【例子句】</span>';
@@ -2806,17 +2977,30 @@ var cH = html? concH: concT;
 var eH = html? exH: exT;
 var oH = html? '<span class="filled">' + om[0] + '</span>': om[0];
 var vH = html? '<span class="filled">' + om[1] + '</span>': om[1];
-var p1 = "In the excerpt above, the author generally asserts that " + cH + ". "
-+ "While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.";
-var p2 = "On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life."
+var p1, p2, p3, p4;
+if(state.clpver === "ours"){
+p1 = "In the passage above, the author mainly argues that " + cH + ". "
++ "While this argument does make sense in some ways, the author reaches such a broad conclusion after looking at only a small part of a much bigger picture, so I can only agree with him in part.";
+p2 = "On the one hand, I have to admit that the author's view, though not perfect, does hold in some situations. "
++ "The reason is simple: the logic behind it agrees with the common sense and the experience of our daily life."
 + (eH? " " + eH: "");
-var p2full = p2;
-var p3 = "On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. "
+p3 = "On the other hand, I must point out that the author takes too simple a view of the problem and ignores the many factors around it. "
++ "Since every person and every situation is different, it should not surprise us if " + oH
++ " do not necessarily " + vH + " in the way the author expects.";
+p4 = "In conclusion, the issue above is a truly complex one, and no simple or absolute answer can be found for it. "
++ "In my view, given how complex it is, the wiser way is to deal with each case according to its own situation.";
+} else {
+p1 = "In the excerpt above, the author generally asserts that " + cH + ". "
++ "While this argument does have some merit in a way, considering that the author comes to this broad assertion on an oversimplified basis, I can only partially agree with his opinion.";
+p2 = "On the one hand, I would like to admit that the author's statement, although suffering from certain flaws, is sensible in some cases, where the implicit rationale behind it accords with the common sense and empirical evidence in our daily life."
++ (eH? " " + eH: "");
+p3 = "On the other hand, I am bound to point out that the author oversimplifies the context and relevant variables. "
 + "Given their distinctive and diverse background, it is not surprising to discover that " + oH
 + " may not necessarily " + vH + " in accordance with the author's presumption.";
-var p4 = "In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. "
+p4 = "In conclusion, the issue mentioned above is a complex one, and there are no simple or absolute answers to it. "
 + "From my perspective, given its complicated nature, it is certainly more advisable to take a case-by-case approach.";
-return [p1, p2full, p3, p4];
+}
+return [p1, p2, p3, p4];
 }
 var hp = build(true), tp = build(false);
 clPlainText = tp.join("\n\n");
@@ -2827,7 +3011,7 @@ var hint = clEl("clWcHint");
 if(!conc) hint.textContent = "先填结论句——全文只有这一句要自己从材料里抓";
 else if(words < 150) hint.textContent = "还差 " + (150 - words) + " 词才到英二最低线——结论句可拼长一点，或把例子写足";
 else if(words < 200) hint.textContent = "已过英二 150 词线，但偏短——约 200–220 词更稳";
-else if(words > 220) hint.textContent = "超了 " + (words - 220) + " 词——写不下时删第 4 段最后一句（From my perspective…）";
+else if(words > 220) hint.textContent = "超了 " + (words - 220) + " 词——写不下时删第 4 段最后一句（" + (state.clpver === "ours"? "In my view": "From my perspective") + "…）";
 else hint.textContent = "在 200–220 词的合适范围";
 }
 renderClEssay();
@@ -2852,6 +3036,15 @@ document.body.removeChild(ta);
 }
 });
 
+/* ---------- 材料类：拼文版本切换 ---------- */
+var clpverTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-clpver]"));
+function showClpver(v){
+state.clpver = (v === "monkey")? "monkey": "ours"; save();
+clpverTabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-clpver") === state.clpver? "true": "false");});
+renderClEssay();
+}
+clpverTabs.forEach(function(t){ t.addEventListener("click", function(){ showClpver(t.getAttribute("data-clpver"));});});
+
 /* ---------- 恢复上次位置 ---------- */
 showTab(state.tab);
 showMod(state.mod);
@@ -2864,8 +3057,10 @@ showCtPara(state.ctpara);
 showCtEssay(state.ctessay);
 showCtpver(state.ctpver);
 showClMod(state.clmod);
+showClver(state.clver);
 showClPara(state.clpara);
 showClEssay(state.clessay);
+showClpver(state.clpver);
 })();
 </script>
 </body>
