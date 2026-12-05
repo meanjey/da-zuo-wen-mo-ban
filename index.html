@@ -1079,6 +1079,10 @@ font-size:16.5px; font-weight:800;
 
 <!-- ===== 图表 · 模板 ===== -->
 <section id="ct-sec-muban" hidden>
+<div class="paratabs" role="tablist" aria-label="图表模板版本">
+<button class="paratab" role="tab" aria-selected="true" data-ctver="ours">我们版</button>
+<button class="paratab" role="tab" aria-selected="false" data-ctver="monkey">Monkey 原版</button>
+</div>
 <div class="tplbar">
 <strong style="font-size:16px;">三段模板 · 每句配中文翻译</strong>
 <button class="switch" id="ctEnOnlySwitch" aria-pressed="false">只看英文<span class="track"></span></button>
@@ -1090,7 +1094,7 @@ font-size:16.5px; font-weight:800;
 <button class="paratab" role="tab" aria-selected="false" data-ctpara="2">第 3 段</button>
 </div>
 <div id="ctTplWrap">
-<div class="ctparapage" data-ct-para-page="0">
+<div class="ctparapage" data-ct-para-page="0" data-ct-ver="monkey">
 <div class="sent">
 <div class="slabel">句 1 · 描图骨架</div>
 <p class="en">As is numerically illustrated in the statistics (among sb about sth), the number/percentage of sth/those who xx is <span class="ph-inline">【数值】</span> / increased/decreased from <span class="ph-inline">【数字1】</span> to <span class="ph-inline">【数字2】</span> in the <span class="ph-inline">【x】</span> years between <span class="ph-inline">【年份1】</span> and <span class="ph-inline">【年份2】</span>, while the number/percentage of sth/those who xx is <span class="ph-inline">【数值】</span> / increased/decreased from <span class="ph-inline">【数字1】</span> to <span class="ph-inline">【数字2】</span>.</p>
@@ -1109,7 +1113,7 @@ font-size:16.5px; font-weight:800;
 </div>
 </div>
 </div>
-<div class="ctparapage" data-ct-para-page="1" hidden>
+<div class="ctparapage" data-ct-para-page="1" data-ct-ver="monkey" hidden>
 <div class="sent">
 <div class="slabel">句 1</div>
 <p class="en">To examine the root cause of this tendency, certain factors should be specifically pointed out here.</p>
@@ -1149,7 +1153,7 @@ font-size:16.5px; font-weight:800;
 </div>
 </div>
 </div>
-<div class="ctparapage" data-ct-para-page="2" hidden>
+<div class="ctparapage" data-ct-para-page="2" data-ct-ver="monkey" hidden>
 <span class="graytag">一字不变 · 照抄</span>
 <div class="sent">
 <div class="slabel">句 1</div>
@@ -1160,6 +1164,88 @@ font-size:16.5px; font-weight:800;
 <div class="slabel">句 2</div>
 <p class="en">Correspondingly, as the vanguard and successor of our society, we should grasp the pulse of this trend and actively meet whatever challenges and opportunities it may bring about.</p>
 <p class="zh">相应地，作为我们社会的先锋与继承人，我们应当把握这一趋势的脉搏，积极应对它可能带来的任何挑战与机遇。</p>
+</div>
+</div>
+<!-- ===== 图表我们版 · 第1段 ===== -->
+<div class="ctparapage" data-ct-para-page="0" data-ct-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1 · 描图骨架</div>
+<p class="en">As the statistics (about <span class="ph-inline">【主题】</span>) show, the number/percentage of sth/those who xx is <span class="ph-inline">【数值】</span> / increased/decreased from <span class="ph-inline">【数字1】</span> to <span class="ph-inline">【数字2】</span> in the <span class="ph-inline">【x】</span> years between <span class="ph-inline">【年份1】</span> and <span class="ph-inline">【年份2】</span>, while the number/percentage of sth/those who xx is <span class="ph-inline">【数值】</span> / increased/decreased from <span class="ph-inline">【数字1】</span> to <span class="ph-inline">【数字2】</span>.</p>
+<p class="zh">正如（关于<span class="ph-inline">【主题】</span>的）统计数据所示，<span class="ph-inline">【描图骨架】</span>。</p>
+<div class="notes">
+<div class="note"><span class="ntag">填空</span><span>(about 【主题】) 可加可不加，能写清统计主题就加，写不出就删掉不扣分。</span></div>
+<div class="note"><span class="ntag">注意</span><span>描图骨架与原版完全相同（the number/percentage of sth/those who… is 值 / increased/decreased from 数字1 to 数字2 in the xx years between 年份1 and 年份2, while 第二组），骨架是填空公式不算指纹，只换了开头。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2 · 点趋势</div>
+<p class="en">In my view, the figures above point to a clear and widespread trend in today's society.</p>
+<p class="zh">在我看来，上述数据指向了当今社会一个明显而普遍的趋势。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>替掉原版的 prevailing tendency among contemporary society，意思一样，词全是熟词。</span></div>
+</div>
+</div>
+</div>
+<!-- ===== 图表我们版 · 第2段 ===== -->
+<div class="ctparapage" data-ct-para-page="1" data-ct-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1</div>
+<p class="en">The reasons behind this trend can be seen from the following points.</p>
+<p class="zh">这一趋势背后的原因，可以从以下几点看出来。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>与图画类我们版第二段开头同一节奏，串着背。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2</div>
+<p class="en">First, economic development comes before everything else.</p>
+<p class="zh">首先，经济发展先于一切。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版引马克思原话太扎眼，这里把意思用自己的话说出来，逻辑不变。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 3</div>
+<p class="en">It is China's growing strength in economy, technology and other fields that makes this trend possible.</p>
+<p class="zh">正是中国在经济、科技等领域不断增长的实力，使这一趋势成为可能。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>强调句保留（加分结构）；原版的 comprehensive national strength、precondition 拆成了熟词，makes this trend possible 就是「构成前提条件」的大白话。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 4</div>
+<p class="en">What's more, the diversity/shift in people's preferences/interests/values is also an important reason behind it.</p>
+<p class="zh">此外，人们偏好/兴趣/价值观的多样性/变化，也是其背后的一个重要原因。</p>
+<div class="notes">
+<div class="note"><span class="ntag">选词</span><span>规则与原版相同——有时间变化选 shift、无时间变化选 diversity；preferences/interests/values 按题选一；people 可换成具体人群（students 等）。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 5</div>
+<p class="en">In addition, social media helps new ideas spread and grow stronger, so a new practice can become a common one in a very short time.</p>
+<p class="zh">此外，社交媒体帮助新观念传播并不断强化，于是，一个新做法能在很短的时间内变成普遍做法。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版的 facilitate、intensification、emerging phenomenon 全换成小词，逻辑没变（观念传得快、扎得深，新现象很快变常态）。</span></div>
+</div>
+</div>
+</div>
+<!-- ===== 图表我们版 · 第3段 ===== -->
+<div class="ctparapage" data-ct-para-page="2" data-ct-ver="ours" hidden>
+<div class="sent">
+<div class="slabel">句 1</div>
+<p class="en">In conclusion, this trend exists for deep reasons, and it will continue to exist in the years to come.</p>
+<p class="zh">总之，这一趋势的存在有其深层原因，并将在未来的岁月里继续存在。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版 profound inherent rationality and inevitability 那串名词拆成一句话说清；years to come 与图画类我们版结尾的 days to come 呼应。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 2</div>
+<p class="en">As the young generation who will build the future of our society, we should keep up with the pulse of this trend and actively face whatever challenges and opportunities it may bring.</p>
+<p class="zh">作为将要建设我们社会未来的年轻一代，我们应当跟上这一趋势的脉搏，积极面对它可能带来的任何挑战与机遇。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>原版 vanguard and successor 换成 the young generation who will build the future；whatever 从句保留撑水平；pulse 只留这一个形象词。</span></div>
+</div>
 </div>
 </div>
 </div>
@@ -1360,10 +1446,41 @@ font-size:16.5px; font-weight:800;
 <div class="note"><span class="ntag">注意</span><span>与图画类结尾同一句，背过就不用再背。</span></div>
 </div>
 </div>
+<span class="graytag">第三段改法 · 我们版</span>
+<div class="sent">
+<div class="slabel">句 1 · 新增（我们版）</div>
+<p class="en">On the other hand, there is still much we can do to make things better.</p>
+<p class="zh">另一方面，我们仍有很多可以做的事，来让情况变得更好。</p>
+</div>
+<div class="sent">
+<div class="slabel">句 2a · 政府（我们版）</div>
+<p class="en">To be specific, the government should introduce proper policies and launch media campaigns to <span class="ph-inline">【目的】</span>.</p>
+<p class="zh">具体来说，政府应当出台恰当的政策、发起媒体宣传活动，以<span class="ph-inline">【目的】</span>。</p>
+</div>
+<div class="sent">
+<div class="slabel">句 2b · 教育机构（我们版）</div>
+<p class="en">To be specific, schools and other education institutions should offer open courses and proper guidance to <span class="ph-inline">【目的】</span>.</p>
+<p class="zh">具体来说，学校等教育机构应当提供公开课与恰当的引导，以<span class="ph-inline">【目的】</span>。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>句框与图画类我们版第三段共用，背一次两处用；目的槽规则同原版（结合第二图自填）。</span></div>
+</div>
+</div>
+<div class="sent">
+<div class="slabel">句 3 · 结尾（我们版）</div>
+<p class="en">The sooner we act, the sooner these efforts will benefit us all in the days to come.</p>
+<p class="zh">我们行动得越早，这些努力就越早在未来的日子里让我们所有人受益。</p>
+<div class="notes">
+<div class="note"><span class="ntag">注意</span><span>与图画类我们版结尾同一句。</span></div>
+</div>
+</div>
 </section>
 
 <!-- ===== 图表 · 拼文 ===== -->
 <section id="ct-sec-pinwen" hidden>
+<div class="paratabs" role="tablist" aria-label="图表拼文版本">
+<button class="paratab" role="tab" aria-selected="true" data-ctpver="ours">我们版</button>
+<button class="paratab" role="tab" aria-selected="false" data-ctpver="monkey">Monkey 原版</button>
+</div>
 <div class="optgroup">
 <div class="glabel">图类型（决定描图谓语和第二段句 4 选词）</div>
 <div class="copts" data-copt="ctype">
@@ -1492,7 +1609,7 @@ font-size:16.5px; font-weight:800;
 "use strict";
 var LS_KEY = "da-zuo-wen-mo-ban-pos";
 var state = { tab:"tuhua", mod:"shenti", para:0, essay:0, tver:"ours", pver:"ours",
-ctmod:"shenti", ctpara:0, ctessay:0,
+ctmod:"shenti", ctpara:0, ctessay:0, ctver:"ours", ctpver:"ours",
 pages:{ shenti:0, cixiang:0, miaotu:0, "ct-shenti":0, "ct-miaotu":0}};
 try{
 var saved = JSON.parse(localStorage.getItem(LS_KEY) || "null");
@@ -1506,6 +1623,8 @@ if(saved.pver === "monkey" || saved.pver === "ours") state.pver = saved.pver;
 if(["shenti","muban","miaotu","fanwen","shuang","pinwen"].indexOf(saved.ctmod) >= 0) state.ctmod = saved.ctmod;
 if(typeof saved.ctpara === "number") state.ctpara = Math.min(2, Math.max(0, saved.ctpara));
 if(typeof saved.ctessay === "number") state.ctessay = Math.min(2, Math.max(0, saved.ctessay));
+if(saved.ctver === "monkey" || saved.ctver === "ours") state.ctver = saved.ctver;
+if(saved.ctpver === "monkey" || saved.ctpver === "ours") state.ctpver = saved.ctpver;
 if(saved.pages){ for(var k in state.pages){ if(typeof saved.pages[k] === "number") state.pages[k] = saved.pages[k];}}
 }
 }catch(e){}
@@ -1899,6 +2018,26 @@ var CHART_DICT = {
 "attributed":"归因于（be attributed to 归因于）","discussion":"讨论（under discussion 讨论中的）"
 };
 for(var ck in CHART_DICT){ if(!(ck in DICT)) DICT[ck] = CHART_DICT[ck]; }
+var CT_OURS_DICT = {
+"show":"显示（as the statistics show 正如统计数据所示）","point to":"指向","widespread":"普遍的",
+"the reasons behind":"背后的原因","reasons":"原因","reason":"原因","economic":"经济的","economy":"经济",
+"growing":"不断增长的","strength":"实力","fields":"领域","possible":"可能的",
+"makes":"使、让（makes this trend possible 使这一趋势成为可能）",
+"stronger":"更强的（grow stronger 不断强化）","grow stronger":"不断强化、越来越强",
+"practice":"做法、实践（a new practice 一种新做法）","exists":"存在","exist":"存在","deep":"深层的",
+"in the years to come":"在未来的岁月里","years to come":"未来的岁月","generation":"一代人","build":"建设",
+"keep up with":"跟上","face":"面对","trend":"趋势","clear":"明显的","today's":"今天的、当今的",
+"in my view":"在我看来","my":"我的","first":"首先","before":"在…之前、先于","everything":"一切","else":"其他的",
+"china's":"中国的","technology":"科技","other":"其他的","important":"重要的","helps":"帮助",
+"ideas":"观念、想法","new":"新的","very":"非常","short":"短的","time":"时间",
+"in conclusion":"总之","conclusion":"结论","continue":"继续","young":"年轻的",
+"challenges":"挑战","opportunities":"机遇","may":"可能","bring":"带来",
+"on the other hand":"另一方面","still":"仍然","much":"许多","things":"事情","better":"更好",
+"media":"媒体","who":"…的人（关系代词）","all":"所有、全部","there":"（there is 有、存在）",
+"can":"能、可以","do":"做","make":"使、让；做出","these":"这些","what's more":"此外"
+};
+for(var ok2 in CT_OURS_DICT){ if(!(ok2 in DICT)) DICT[ok2] = CT_OURS_DICT[ok2]; }
+DICT["common"] = "共同的；普遍的、常见的（a common one 一种普遍做法）";
 var FALLBACK_MEAN = "这个词在标注里有讲解——看这句下面的用法标注（选词 / 填空 / 注意）。";
 var PHRASES = Object.keys(DICT).filter(function(k){ return k.indexOf(" ") >= 0; })
 .sort(function(a, b){ return b.split(" ").length - a.split(" ").length; });
@@ -2025,7 +2164,7 @@ var ctParaNo = document.getElementById("ctParaNo");
 function showCtPara(i){
 state.ctpara = Math.min(2, Math.max(0, i)); save();
 ctParaTabs.forEach(function(t){ t.setAttribute("aria-selected", Number(t.getAttribute("data-ctpara")) === state.ctpara? "true": "false");});
-ctParaPages.forEach(function(p){ p.hidden = Number(p.getAttribute("data-ct-para-page"))!== state.ctpara;});
+ctParaPages.forEach(function(p){ p.hidden = !(p.getAttribute("data-ct-ver") === state.ctver && Number(p.getAttribute("data-ct-para-page")) === state.ctpara);});
 ctParaNo.textContent = (state.ctpara + 1) + " / 3";
 ctParaPrev.disabled = (state.ctpara === 0);
 ctParaNext.disabled = (state.ctpara === 2);
@@ -2033,6 +2172,15 @@ ctParaNext.disabled = (state.ctpara === 2);
 ctParaTabs.forEach(function(t){ t.addEventListener("click", function(){ showCtPara(Number(t.getAttribute("data-ctpara")));});});
 ctParaPrev.addEventListener("click", function(){ showCtPara(state.ctpara - 1);});
 ctParaNext.addEventListener("click", function(){ showCtPara(state.ctpara + 1);});
+
+/* ---------- 图表类：模板版本切换 ---------- */
+var ctverTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-ctver]"));
+function showCtver(v){
+state.ctver = (v === "monkey")? "monkey": "ours"; save();
+ctverTabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-ctver") === state.ctver? "true": "false");});
+showCtPara(state.ctpara);
+}
+ctverTabs.forEach(function(t){ t.addEventListener("click", function(){ showCtver(t.getAttribute("data-ctver"));});});
 
 var ctEnSwitch = document.getElementById("ctEnOnlySwitch");
 ctEnSwitch.addEventListener("click", function(){
@@ -2114,28 +2262,49 @@ if(!topic) return "";
 return html? " (about " + '<span class="filled">' + esc(topic) + '</span>' + ")": " (about " + topic + ")";
 }
 function build(html){
-var p1 = "As is numerically illustrated in the statistics" + topicH(html) + ", "
-+ ctSeg(html, obj1, cchoice.type1, true)
-+ (obj2? ", while " + ctSeg(html, obj2, cchoice.type2, false): "")
-+ ". From my perspective, the above figures reveal a currently prevailing tendency among contemporary society.";
+var ours = state.ctpver === "ours";
 var sd = cchoice.ctype === "change"? "shift": "diversity";
 var pop = ctEl("ctPop").value.trim() || "relevant population";
-var popPhrase, popPhraseT;
+var popPhrase, popPhraseT, popIn, popInT;
 if(pop === "relevant population"){
 popPhrase = "relevant population's " + cchoice.word4;
 popPhraseT = popPhrase;
+popIn = popPhrase;
+popInT = popPhrase;
 } else {
 var poss = /s$/.test(pop)? "'": "'s";
-popPhrase = "the " + (html? '<span class="filled">' + esc(pop) + '</span>': pop) + poss + " " + cchoice.word4;
+var popH = html? '<span class="filled">' + esc(pop) + '</span>': pop;
+popPhrase = "the " + popH + poss + " " + cchoice.word4;
 popPhraseT = "the " + pop + poss + " " + cchoice.word4;
+popIn = popH + poss + " " + cchoice.word4;
+popInT = pop + poss + " " + cchoice.word4;
 }
-var p2 = "To examine the root cause of this tendency, certain factors should be specifically pointed out here. "
+var p1, p2, p3;
+if(ours){
+p1 = "As the statistics" + topicH(html) + " show, "
++ ctSeg(html, obj1, cchoice.type1, true)
++ (obj2? ", while " + ctSeg(html, obj2, cchoice.type2, false): "")
++ ". In my view, the figures above point to a clear and widespread trend in today's society.";
+p2 = "The reasons behind this trend can be seen from the following points. "
++ "First, economic development comes before everything else. "
++ "It is China's growing strength in economy, technology and other fields that makes this trend possible. "
++ "What's more, the " + sd + " in " + (html? popIn: popInT) + " is also an important reason behind it. "
++ "In addition, social media helps new ideas spread and grow stronger, so a new practice can become a common one in a very short time.";
+p3 = "In conclusion, this trend exists for deep reasons, and it will continue to exist in the years to come. "
++ "As the young generation who will build the future of our society, we should keep up with the pulse of this trend and actively face whatever challenges and opportunities it may bring.";
+} else {
+p1 = "As is numerically illustrated in the statistics" + topicH(html) + ", "
++ ctSeg(html, obj1, cchoice.type1, true)
++ (obj2? ", while " + ctSeg(html, obj2, cchoice.type2, false): "")
++ ". From my perspective, the above figures reveal a currently prevailing tendency among contemporary society.";
+p2 = "To examine the root cause of this tendency, certain factors should be specifically pointed out here. "
 + "First and foremost, just as Karl Marx once said, the economic basis determines the superstructure. "
 + "It is precisely the boosting comprehensive national strength of China that constitutes the precondition for the above-mentioned tendency. "
 + "What's more, the " + sd + " of " + (html? popPhrase: popPhraseT) + " is one of the contributing dynamics. "
 + "In addition, social media platforms substantially facilitate the flow and intensification of certain awareness, thus accelerating the transition from an emerging phenomenon into the new reality.";
-var p3 = "In conclusion, the current tendency is of profound inherent rationality and inevitability, and will continue to exist in the foreseeable future. "
+p3 = "In conclusion, the current tendency is of profound inherent rationality and inevitability, and will continue to exist in the foreseeable future. "
 + "Correspondingly, as the vanguard and successor of our society, we should grasp the pulse of this trend and actively meet whatever challenges and opportunities it may bring about.";
+}
 return [p1, p2, p3];
 }
 var hp = build(true), tp = build(false);
@@ -2171,6 +2340,15 @@ document.body.removeChild(ta);
 }
 });
 
+/* ---------- 图表类：拼文版本切换 ---------- */
+var ctpverTabs = Array.prototype.slice.call(document.querySelectorAll(".paratab[data-ctpver]"));
+function showCtpver(v){
+state.ctpver = (v === "monkey")? "monkey": "ours"; save();
+ctpverTabs.forEach(function(t){ t.setAttribute("aria-selected", t.getAttribute("data-ctpver") === state.ctpver? "true": "false");});
+renderCtEssay();
+}
+ctpverTabs.forEach(function(t){ t.addEventListener("click", function(){ showCtpver(t.getAttribute("data-ctpver"));});});
+
 /* ---------- 恢复上次位置 ---------- */
 showTab(state.tab);
 showMod(state.mod);
@@ -2178,8 +2356,10 @@ showTver(state.tver);
 showEssay(state.essay);
 showPver(state.pver);
 showCtMod(state.ctmod);
+showCtver(state.ctver);
 showCtPara(state.ctpara);
 showCtEssay(state.ctessay);
+showCtpver(state.ctpver);
 })();
 </script>
 </body>
