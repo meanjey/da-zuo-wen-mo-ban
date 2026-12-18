@@ -204,6 +204,7 @@ background:transparent; color:#ffffff; font-size:24px; line-height:1;
 
 /* 拼文 */
 .optgroup{ margin-bottom:14px;}
+.optgroup[hidden],.field[hidden]{ display:none!important;}
 .optgroup .glabel{ font-weight:800; font-size:15px; margin-bottom:6px;}
 .opts,.copts,.clopts{ display:flex; flex-wrap:wrap; gap:8px;}
 .opt{
@@ -467,11 +468,11 @@ font-size:16.5px; font-weight:800;
 <p class="zh"><span class="ph-inline">【xx】</span>的重要性，可以从以下几点看出来。</p>
 </div>
 <div class="sent">
-<div class="slabel">句 2</div>
-<p class="en">First, few would deny that, with all other conditions being equal, <span class="ph-inline">【xx】</span> is often the key that decides between academic/professional/social success and failure.</p>
-<p class="zh">首先，很少有人会否认：在其他条件都相同的情况下，<span class="ph-inline">【xx】</span>往往是决定学业/职业/社会成败的关键。</p>
+<div class="slabel">句 2 · 固定 life，不用再选</div>
+<p class="en">First, few would deny that, with all other conditions being equal, <span class="ph-inline">【xx】</span> is often the key that decides between life success and failure.</p>
+<p class="zh">首先，很少有人会否认：在其他条件都相同的情况下，<span class="ph-inline">【xx】</span>往往是决定人生成败的关键。</p>
 <div class="notes">
-<div class="note"><span class="ntag">选词</span><span>success 前按对象选 academic/professional/social（也可 life）。</span></div>
+<div class="note"><span class="ntag">固定</span><span>success 前固定 life，不用再选——个人类、社会类都用 life success。</span></div>
 <div class="note"><span class="ntag">注意</span><span>with all other conditions being equal 是独立主格，防夸张的话术和原版同理；success and failure 比原版的 success or not 更好背。</span></div>
 </div>
 </div>
@@ -888,14 +889,14 @@ font-size:16.5px; font-weight:800;
 </div>
 </div>
 <div class="optgroup grp-monkey" hidden>
-<div class="glabel">个人类 / 社会类（决定第二段句 3）</div>
+<div class="glabel">个人类 / 社会类（原版才选，决定第二段句 3；我们版句3通用，不用再选）</div>
 <div class="opts" data-opt="scope">
 <button class="opt" aria-pressed="true" data-val="personal">个人类 · 由小及大</button>
 <button class="opt" aria-pressed="false" data-val="social">社会类 · 由大及小</button>
 </div>
 </div>
-<div class="optgroup">
-<div class="glabel">success 前的词</div>
+<div class="optgroup grp-monkey" hidden>
+<div class="glabel">success 前的词（原版才选；我们版固定 life）</div>
 <div class="opts" data-opt="succ">
 <button class="opt en" aria-pressed="true" data-val="academic">academic 学业</button>
 <button class="opt en" aria-pressed="false" data-val="professional">professional 职业</button>
@@ -2147,8 +2148,8 @@ font-size:16.5px; font-weight:800;
 </figure>
 <p class="body"><b>The cartoon presents us with a worrying and thought-provoking scene:</b> <u class="fill">a young man is bending under a huge stone marked "pressure", while a small sprout is struggling to grow beside him</u><b>.</b> <b>What the cartoon really tells us is simple: the issue of</b> <u class="fill">declining vitality</u> <b>is well worth our attention.</b></p>
 <p class="gist"><b>大意：</b>漫画呈现令人担忧的一幕：年轻人被写着 pressure 的巨石压弯了腰，旁边一株小芽在挣扎着生长；图意很简单，活力下降这个问题非常值得我们关注。</p>
-<p class="body"><b>The importance of</b> <u class="fill">vitality</u> <b>can be seen from the following points. First, few would deny that, with all other conditions being equal,</b> <u class="fill">vitality</u> <b>is often the key that decides between</b> <u class="fill">social</u> <b>success and failure. For example,</b> <u class="fill">a friend of mine kept running every morning for one term, and his physical test score improved from a fail to a good mark</u><b>. For individuals, it helps us grow into better people; for society as a whole, it is a driving force behind lasting progress. Without</b> <u class="fill">vitality</u><b>, by contrast, we would find it hard to make real progress, and sooner or later we would pay a heavy price for it.</b></p>
-<p class="gist"><b>大意：</b>活力的重要性：它是决定社会成败的关键（晨跑一学期、体测从不及格变良好的例子）；对个人它帮助我们成长为更好的人，对整个社会它是持久进步的推动力；没有它难有真进步，还要付出沉重代价。</p>
+<p class="body"><b>The importance of</b> <u class="fill">vitality</u> <b>can be seen from the following points. First, few would deny that, with all other conditions being equal,</b> <u class="fill">vitality</u> <b>is often the key that decides between life success and failure. For example,</b> <u class="fill">a friend of mine kept running every morning for one term, and his physical test score improved from a fail to a good mark</u><b>. For individuals, it helps us grow into better people; for society as a whole, it is a driving force behind lasting progress. Without</b> <u class="fill">vitality</u><b>, by contrast, we would find it hard to make real progress, and sooner or later we would pay a heavy price for it.</b></p>
+<p class="gist"><b>大意：</b>活力的重要性：它是决定人生成败的关键（晨跑一学期、体测从不及格变良好的例子）；对个人它帮助我们成长为更好的人，对整个社会它是持久进步的推动力；没有它难有真进步，还要付出沉重代价。</p>
 <p class="body"><b>In short,</b> <u class="fill">vitality</u> <b>is truly important, and effective measures must be taken without delay. To be specific, the government should introduce proper policies and use the media to spread this idea, so that</b> <u class="fill">the awareness of vitality</u> <b>takes root in everyone's heart. Knowing it is only the first step; putting it into practice is what truly counts. The sooner we act, the sooner this awareness will benefit us all in the days to come.</b></p>
 <p class="gist"><b>大意：</b>政府出台政策、用媒体传播，让活力意识在每个人心中扎根；知道只是第一步，付诸实践才算数；越早行动越早受益。</p>
 <p style="font-size:13.5px;color:var(--sub);">真题图不同就只换描图句和主题词，骨架不动。</p>
@@ -2412,13 +2413,13 @@ var p1T = "The cartoon presents us with a " + choice.opening + " scene: " + desc
 
 var p2H = "The importance of " + xxH + " can be seen from the following points. "
 + "First, few would deny that, with all other conditions being equal, " + xxH
-+ " is often the key that decides between " + choice.succ + " success and failure. "
++ " is often the key that decides between life success and failure. "
 + (ex? "For example, " + exH + ". ": "")
 + s3 + " "
 + "Without " + xxH + ", by contrast, we would find it hard to make real progress, and sooner or later we would pay a heavy price for it.";
 var p2T = "The importance of " + xxT + " can be seen from the following points. "
 + "First, few would deny that, with all other conditions being equal, " + xxT
-+ " is often the key that decides between " + choice.succ + " success and failure. "
++ " is often the key that decides between life success and failure. "
 + (ex? "For example, " + ex + ". ": "")
 + s3 + " "
 + "Without " + xxT + ", by contrast, we would find it hard to make real progress, and sooner or later we would pay a heavy price for it.";
@@ -2666,7 +2667,7 @@ var CL_DICT = {
 "advisable":"明智的","approach":"方法","wander":"闲逛、漫步",
 "author's":"作者的","considering":"考虑到","comes":"得出（comes to this assertion 得出这一论断）",
 "basis":"基础","opinion":"观点","agree":"同意","although":"虽然","where":"在…情况下",
-"daily":"日常的","life":"生活","given":"考虑到（given 鉴于、考虑到）","background":"背景",
+"daily":"日常的","life":"人生、生活（life success 人生成败）","given":"考虑到（given 鉴于、考虑到）","background":"背景",
 "answers":"答案","nature":"本质","certainly":"无疑、确实","experienced":"经历",
 "stories":"故事、报道","news":"新闻","too":"太、过于（too numerous to count 多得数不清）",
 "count":"数、清点（too numerous to count 多得数不清）","on the one hand":"一方面",
